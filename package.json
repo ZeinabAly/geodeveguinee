@@ -1,0 +1,23 @@
+{
+  "name": "gdg-platform",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@12.11.2",
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend start:dev",
+    "build": "pnpm -r build",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:backend": "pnpm --filter backend build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:up": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env up -d",
+    "db:down": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env down",
+    "db:logs": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env logs -f postgres"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}
