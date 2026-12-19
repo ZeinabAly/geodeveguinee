@@ -13,7 +13,7 @@
     "test": "pnpm -r test",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "db:up": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env up -d",
+    "db:up": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env up -d --wait",
     "db:down": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env down",
     "db:logs": "docker-compose -f infrastructure/docker/docker-compose.yml --env-file infrastructure/docker/.env logs -f postgres"
   },

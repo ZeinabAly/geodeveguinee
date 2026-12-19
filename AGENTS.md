@@ -4,7 +4,7 @@
 
 Monorepo de la plateforme web de gestion et de suivi de dossiers pour une entreprise minière (utilisateurs internes et externes).
 
-- **Frontend** (`frontend/`) : Next.js (App Router), TypeScript, Tailwind CSS, Vitest + React Testing Library, Playwright.
+- **Frontend** (`frontend/`) : Next.js (App Router), TypeScript, Tailwind CSS, `next-intl` (FR/EN), Vitest + React Testing Library, Playwright.
 - **Backend** (`backend/`) : NestJS, TypeScript, Prisma ORM, PostgreSQL, Jest + Supertest.
 - **Infrastructure locale** (`infrastructure/docker/`) : Docker Compose pour PostgreSQL.
 
@@ -12,7 +12,8 @@ Monorepo de la plateforme web de gestion et de suivi de dossiers pour une entrep
 
 1. **Approche progressive** : Chaque fonctionnalité métier doit être isolée dans son propre module/feature avec ses propres modèles, services, contrôleurs, tests et migrations.
 2. **Frontend (`frontend/src/`)** :
-   - `app/` : routes App Router uniquement (pages et layouts légers).
+   - `app/[locale]/` : routes App Router uniquement (pages et layouts légers, FR sur `/` et EN sur `/en/`).
+   - `i18n/` et `frontend/messages/` : configuration `next-intl` et dictionnaires `fr.json` / `en.json`.
    - `components/ui/` et `components/layout/` : composants partagés réutilisables sans logique métier.
    - `features/<nom>/` : composants, hooks et types spécifiques à une fonctionnalité.
    - `config/` et `lib/api/` : configuration centralisée et client HTTP.
@@ -20,7 +21,7 @@ Monorepo de la plateforme web de gestion et de suivi de dossiers pour une entrep
    - `config/` : configuration globale et validation des variables d'environnement.
    - `common/` : filtres, guards, interceptors et décorateurs transversaux.
    - `prisma/` : accès centralisé à PostgreSQL.
-   - `health/` : endpoint de disponibilité (`GET /v1/health`).
+   - `health/` : endpoint de disponibilité (`GET /api/health`).
    - `modules/<nom>/` : futurs modules métier.
 4. **Nommage** :
    - Fichiers et dossiers en `kebab-case` (ex. `hero-section.tsx`, `http-exception.filter.ts`).

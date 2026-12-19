@@ -1,0 +1,173 @@
+{
+  "Metadata": {
+    "title": "Géo Développement Guinée",
+    "description": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée."
+  },
+  "Header": {
+    "brand": "Géo Développement Guinée",
+    "navLabel": "Navigation principale",
+    "menuOpen": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "presentation": "Présentation",
+    "expertise": "Expertise",
+    "references": "Références",
+    "teams": "Équipes",
+    "contactCta": "Nous contacter",
+    "switchLocaleLabel": "Changer de langue"
+  },
+  "Showcase": {
+    "Hero": {
+      "title": "Des données du sous-sol aux décisions durables",
+      "subtitle": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée.",
+      "primaryCta": "Découvrir nos expertises",
+      "secondaryCta": "Télécharger la brochure  ↓",
+      "imagePlaceholder": "Photographie de la mine"
+    },
+    "KeyFigures": {
+      "eyebrow": "CHIFFRES CLÉS",
+      "items": [
+        { "value": "15+", "label": "années d’expérience" },
+        { "value": "24", "label": "missions accompagnées" },
+        { "value": "8", "label": "régions d’intervention" },
+        { "value": "5", "label": "domaines d’expertise" }
+      ]
+    },
+    "Presentation": {
+      "eyebrow": "PRÉSENTATION DE GDG",
+      "title": "Un partenaire à chaque étape du projet minier",
+      "paragraph1": "Géo Développement Guinée est un cabinet guinéen de conseil qui réunit des compétences en géologie, ingénierie minière, environnement et sciences sociales.",
+      "paragraph2": "De l’exploration à la réhabilitation, nous aidons les porteurs de projets à fiabiliser leurs données, à éclairer leurs décisions et à intégrer les enjeux du terrain.",
+      "cta": "Lire plus  →",
+      "imagePlaceholder": "Équipe sur le terrain",
+      "imageCaption": "VISUEL ILLUSTRATIF"
+    },
+    "Projects": {
+      "title": "Nos réalisations",
+      "allProjectsCta": "Tous les projets  →",
+      "prevLabel": "Projet précédent",
+      "nextLabel": "Projet suivant",
+      "imagePlaceholder": "Photographie du projet",
+      "items": [
+        {
+          "index": "01",
+          "shortLabel": "01  /  Réalisation",
+          "meta": "RÉALISATION 01",
+          "title": "Projet 1"
+        },
+        {
+          "index": "02",
+          "shortLabel": "02  /  Réalisation",
+          "meta": "2026  ·  Boffa",
+          "title": "SD Mining"
+        },
+        {
+          "index": "03",
+          "shortLabel": "03  /  Réalisation",
+          "meta": "RÉALISATION 03",
+          "title": "Projet 3"
+        }
+      ]
+    },
+    "Philosophy": {
+      "title": "Notre philosophie",
+      "subtitle": "Nous privilégions le dialogue avec les communautés, la participation des acteurs locaux et la transparence dans le suivi des engagements.",
+      "pillars": [
+        {
+          "number": "01",
+          "title": "Dialogue",
+          "description": "Le dialogue avec les communautés."
+        },
+        {
+          "number": "02",
+          "title": "Transparence",
+          "description": "La transparence dans le suivi des engagements."
+        },
+        {
+          "number": "03",
+          "title": "Engagement",
+          "description": "La participation des acteurs locaux."
+        }
+      ]
+    },
+    "Partners": {
+      "title": "Nos partenaires",
+      "pause": "Pause  Ⅱ",
+      "resume": "Reprendre  ▶",
+      "placeholder": "Logos et noms des partenaires"
+    },
+    "MiningCycle": {
+      "title": "Le cycle d’un projet minier",
+      "subtitle": "Six étapes, de la première lecture du terrain à la remise en état du site.",
+      "cta": "Notre démarche  →",
+      "diagramPlaceholder": "Illustration originale · six étapes",
+      "stepsCount": "06",
+      "stepsLabel": "Étapes",
+      "steps": [
+        "Explorer",
+        "Évaluer",
+        "Concevoir",
+        "Autoriser",
+        "Exploiter",
+        "Réhabiliter"
+      ]
+    },
+    "Expertise": {
+      "title": "Nos domaines d’expertise",
+      "subtitle": "Cinq domaines complémentaires pour éclairer les décisions à chaque phase d’un projet minier.",
+      "items": [
+        {
+          "key": "geology",
+          "title": "Géologie et exploration",
+          "description": "Caractériser les ressources à partir de travaux de terrain, d’analyses et de modèles géologiques."
+        },
+        {
+          "key": "feasibility",
+          "title": "Faisabilité et ingénierie",
+          "description": "Évaluer la viabilité des projets et dimensionner les choix techniques, des ressources au dossier final."
+        },
+        {
+          "key": "environment",
+          "title": "Environnement et conformité",
+          "description": "Évaluer les impacts, planifier leur atténuation et accompagner la conformité jusqu’à la fermeture."
+        },
+        {
+          "key": "social",
+          "title": "Responsabilité sociale",
+          "description": "Structurer le dialogue, évaluer les impacts sociaux et accompagner le développement local."
+        },
+        {
+          "key": "systems",
+          "title": "Systèmes, qualité et formation",
+          "description": "Structurer les données, fiabiliser les contrôles QA/QC et transmettre les savoir-faire."
+        }
+      ]
+    },
+    "ContactBanner": {
+      "title": "Parlons de votre projet",
+      "subtitle": "Échangeons sur vos besoins et la prochaine étape de votre projet minier.",
+      "primaryCta": "Nous contacter",
+      "secondaryCta": "Télécharger la brochure  ↓"
+    }
+  },
+  "Footer": {
+    "companyName": "Géo Développement Guinée",
+    "companyDescription": "Cabinet guinéen de conseil en géologie, mines, environnement et responsabilité sociale.",
+    "navigationTitle": "Navigation",
+    "navLinks": {
+      "presentation": "Présentation",
+      "expertise": "Expertise",
+      "references": "Références",
+      "teams": "Équipes",
+      "brochure": "Brochure"
+    },
+    "contactTitle": "Coordonnées",
+    "address": "Belle-Vue, Immeuble Mathurin Bangoura, 3e étage, axe Madina, près de la Pharmacie Safia, Conakry",
+    "phone": "(+224) 622 131 751",
+    "email": "contact@gdg.example · Adresse provisoire",
+    "documentationTitle": "Documentation",
+    "brochureTitle": "Brochure institutionnelle 2026",
+    "downloadPdf": "Télécharger le PDF  ↓",
+    "legal": "Mentions légales",
+    "copyright": "© 2026 GDG"
+  }
+}

@@ -5,7 +5,7 @@ Plateforme web de gestion et de suivi de dossiers pour une entreprise minière, 
 ## Structure du dépôt
 
 ```text
-├── frontend/               # Application Next.js (App Router, TypeScript, Tailwind CSS)
+├── frontend/               # Application Next.js (App Router, TypeScript, Tailwind CSS, next-intl FR/EN)
 ├── backend/                # API NestJS (TypeScript, Prisma, PostgreSQL)
 ├── infrastructure/
 │   └── docker/             # Docker Compose pour PostgreSQL en local
@@ -46,6 +46,9 @@ Plateforme web de gestion et de suivi de dossiers pour une entreprise minière, 
 
    _(Pour arrêter : `pnpm db:down`)_
 
+   La commande attend que PostgreSQL soit prêt. Un volume créé avec une autre version majeure
+   de PostgreSQL nécessite une migration avant d'être utilisé avec PostgreSQL 17.
+
 4. **Générer le client Prisma** :
 
    ```bash
@@ -57,8 +60,9 @@ Plateforme web de gestion et de suivi de dossiers pour une entreprise minière, 
    pnpm dev:backend
    pnpm dev:frontend
    ```
-   - Frontend : http://localhost:3000
+   - Frontend : http://localhost:3000 (FR) et http://localhost:3000/en (EN)
    - Backend (health check) : http://localhost:3001/v1/health
+   - Le frontend signale une erreur si le port 3000 est déjà occupé, au lieu de choisir un autre port.
 
 ## Scripts principaux
 

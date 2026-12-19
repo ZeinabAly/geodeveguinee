@@ -1,0 +1,185 @@
+{
+  "Metadata": {
+    "title": "Géo Développement Guinée",
+    "description": "Geology, mining, environment, QA/QC, and social responsibility serving mining projects in Guinea."
+  },
+  "Header": {
+    "brand": "Géo Développement Guinée",
+    "navLabel": "Main navigation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "presentation": "About",
+    "expertise": "Expertise",
+    "references": "Projects",
+    "teams": "Teams",
+    "contactCta": "Contact us",
+    "switchLocaleLabel": "Switch language"
+  },
+  "Showcase": {
+    "Hero": {
+      "title": "From subsurface data to sustainable decisions",
+      "subtitle": "Geology, mining, environment, QA/QC, and social responsibility serving mining projects in Guinea.",
+      "primaryCta": "Explore our expertise",
+      "secondaryCta": "Download brochure",
+      "imagePlaceholder": "Mine site photograph"
+    },
+    "KeyFigures": {
+      "eyebrow": "KEY FIGURES",
+      "items": [
+        {
+          "value": "15+",
+          "label": "years of experience"
+        },
+        {
+          "value": "24",
+          "label": "supported missions"
+        },
+        {
+          "value": "8",
+          "label": "intervention regions"
+        },
+        {
+          "value": "5",
+          "label": "areas of expertise"
+        }
+      ]
+    },
+    "Presentation": {
+      "eyebrow": "ABOUT GDG",
+      "title": "A partner at every stage of the mining project",
+      "paragraph1": "Géo Développement Guinée is a Guinean consulting firm combining expertise in geology, mining engineering, environment, and social sciences.",
+      "paragraph2": "From exploration to rehabilitation, we help project owners validate their data, inform their decisions, and integrate field realities.",
+      "cta": "Read more",
+      "imagePlaceholder": "Team in the field",
+      "imageCaption": "ILLUSTRATIVE VISUAL"
+    },
+    "Projects": {
+      "title": "Our projects",
+      "allProjectsCta": "All projects  →",
+      "prevLabel": "Previous project",
+      "nextLabel": "Next project",
+      "imagePlaceholder": "Project photograph",
+      "items": [
+        {
+          "index": "01",
+          "shortLabel": "01  /  Project",
+          "meta": "PROJECT 01",
+          "title": "Project 1"
+        },
+        {
+          "index": "02",
+          "shortLabel": "02  /  Project",
+          "meta": "2026  ·  Boffa",
+          "title": "SD Mining"
+        },
+        {
+          "index": "03",
+          "shortLabel": "03  /  Project",
+          "meta": "PROJECT 03",
+          "title": "Project 3"
+        }
+      ]
+    },
+    "Philosophy": {
+      "title": "Our philosophy",
+      "subtitle": "We prioritize dialogue with communities, participation of local stakeholders, and transparency in tracking commitments.",
+      "pillars": [
+        {
+          "number": "01",
+          "title": "Dialogue",
+          "description": "Dialogue with communities."
+        },
+        {
+          "number": "02",
+          "title": "Transparency",
+          "description": "Transparency in tracking commitments."
+        },
+        {
+          "number": "03",
+          "title": "Engagement",
+          "description": "Participation of local stakeholders."
+        }
+      ]
+    },
+    "Partners": {
+      "title": "Our partners",
+      "pause": "Pause  Ⅱ",
+      "resume": "Resume  ▶",
+      "placeholder": "Partner logos and names"
+    },
+    "MiningCycle": {
+      "title": "The lifecycle of a mining project",
+      "subtitle": "Six stages, from initial field assessment to site rehabilitation.",
+      "cta": "Our approach  →",
+      "diagramPlaceholder": "Original illustration · six stages",
+      "stepsCount": "06",
+      "stepsLabel": "Stages",
+      "steps": [
+        "Explore",
+        "Evaluate",
+        "Design",
+        "Permit",
+        "Operate",
+        "Rehabilitate"
+      ]
+    },
+    "Expertise": {
+      "title": "Our areas of expertise",
+      "subtitle": "Five complementary disciplines to inform decisions at every phase of a mining project.",
+      "items": [
+        {
+          "key": "geology",
+          "title": "Geology & exploration",
+          "description": "Characterize resources through fieldwork, laboratory analyses, and geological models."
+        },
+        {
+          "key": "feasibility",
+          "title": "Feasibility & engineering",
+          "description": "Assess project viability and size technical choices, from resources to the final study."
+        },
+        {
+          "key": "environment",
+          "title": "Environment & compliance",
+          "description": "Assess impacts, plan mitigation measures, and support compliance through closure."
+        },
+        {
+          "key": "social",
+          "title": "Social responsibility",
+          "description": "Structure dialogue, assess social impacts, and support local development."
+        },
+        {
+          "key": "systems",
+          "title": "Systems, quality & training",
+          "description": "Structure data, strengthen QA/QC controls, and transfer technical know-how."
+        }
+      ]
+    },
+    "ContactBanner": {
+      "title": "Let’s discuss your project",
+      "subtitle": "Let’s talk about your needs and the next stage of your mining project.",
+      "primaryCta": "Contact us",
+      "secondaryCta": "Download brochure  ↓"
+    }
+  },
+  "Footer": {
+    "companyName": "Géo Développement Guinée",
+    "companyDescription": "Guinean consulting firm in geology, mining, environment, and social responsibility.",
+    "navigationTitle": "Navigation",
+    "navLinks": {
+      "presentation": "About",
+      "expertise": "Expertise",
+      "references": "Projects",
+      "teams": "Teams",
+      "brochure": "Brochure"
+    },
+    "contactTitle": "Contact details",
+    "address": "Belle-Vue, Immeuble Mathurin Bangoura, 3rd floor, axe Madina, near Pharmacie Safia, Conakry",
+    "phone": "(+224) 622 131 751",
+    "email": "contact@gdg.example · Temporary address",
+    "documentationTitle": "Documentation",
+    "brochureTitle": "Institutional Brochure 2026",
+    "downloadPdf": "Download PDF  ↓",
+    "legal": "Legal notice",
+    "copyright": "© 2026 GDG"
+  }
+}

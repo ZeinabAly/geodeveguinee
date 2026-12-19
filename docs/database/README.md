@@ -3,7 +3,7 @@
 ## SGBD et ORM retenus
 
 - **SGBD** : PostgreSQL 17 (conteneur `postgres:17-alpine` en développement local).
-- **ORM et migrations** : Prisma (`@prisma/client` et `prisma`).
+- **ORM et migrations** : Prisma 7 (`@prisma/client`, `@prisma/adapter-pg`, `pg`, `prisma` et `backend/prisma.config.ts`).
 
 ## Justification
 
