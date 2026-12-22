@@ -13,7 +13,8 @@
     "references": "Projects",
     "teams": "Teams",
     "contactCta": "Contact us",
-    "switchLocaleLabel": "Switch language"
+    "switchLocaleLabel": "Switch language",
+    "brochure": "Brochure"
   },
   "Showcase": {
     "Hero": {
@@ -114,14 +115,7 @@
       "diagramPlaceholder": "Original illustration · six stages",
       "stepsCount": "06",
       "stepsLabel": "Stages",
-      "steps": [
-        "Explore",
-        "Evaluate",
-        "Design",
-        "Permit",
-        "Operate",
-        "Rehabilitate"
-      ]
+      "steps": ["Explore", "Evaluate", "Design", "Permit", "Operate", "Rehabilitate"]
     },
     "Expertise": {
       "title": "Our areas of expertise",
@@ -181,5 +175,439 @@
     "downloadPdf": "Download PDF  ↓",
     "legal": "Legal notice",
     "copyright": "© 2026 GDG"
+  },
+  "Presentation": {
+    "title": "Who we are",
+    "subtitle": "A Guinean consulting firm in geology, mining and the environment, GDG supports the sector in its decisions.",
+    "aboutTitle": "About GDG",
+    "about1": "GDG is a Guinean consulting firm in geology, mining, environment and social responsibility. We study the subsurface, analyse resources and assess risks to inform decisions on mining projects.",
+    "about2": "We support project developers, mining companies, investors, local communities and public authorities. Our recommendations reflect field realities, regulatory requirements and environmental issues.",
+    "aboutImageAlt": "Team observing a rock outcrop",
+    "domainsTitle": "Our areas of work",
+    "domains": [
+      {
+        "title": "Geology",
+        "text": "Map formations and interpret field observations."
+      },
+      {
+        "title": "Resource analysis",
+        "text": "Assess mineral potential and clarify uncertainties."
+      },
+      {
+        "title": "Risk assessment",
+        "text": "Identify risks and define priority measures."
+      },
+      {
+        "title": "Technical support",
+        "text": "Prepare works and support their follow-up on site."
+      }
+    ],
+    "environmentTitle": "Regulation and environment",
+    "environmentTag": "Project issues",
+    "environment": [
+      {
+        "title": "Baseline",
+        "text": "Set a reference point before works begin."
+      },
+      {
+        "title": "Water and soils",
+        "text": "Identify sensitive environments to protect."
+      },
+      {
+        "title": "Regulatory framework",
+        "text": "Identify the requirements that apply to the project."
+      },
+      {
+        "title": "Environmental monitoring",
+        "text": "Track impacts and control measures."
+      }
+    ],
+    "missionTitle": "Our mission, vision and values",
+    "missionSubtitle": "The principles behind GDG’s advice.",
+    "mission": [
+      {
+        "title": "Mission",
+        "text": "Inform mining decisions with rigorous geological analysis and tailored advice."
+      },
+      {
+        "title": "Vision",
+        "text": "Make subsurface knowledge a lever for responsible decisions in Guinean mining."
+      },
+      {
+        "title": "Values",
+        "text": "Act with rigour, integrity and responsibility towards people and the environment."
+      }
+    ],
+    "orgEyebrow": "Organisation and governance",
+    "orgTitle": "Our organisation",
+    "orgSubtitle": "A general management and ten staff members.",
+    "direction": "Management",
+    "director": "Managing Director",
+    "directionUnit": "General management",
+    "member": "Staff member",
+    "whyTitle": "Why <em>trust</em> GDG?",
+    "whySubtitle": "From the field to the decision, support combining mining expertise, analytical rigour and attention to project impacts.",
+    "contactCta": "Contact us",
+    "why": [
+      {
+        "title": "Integrated expertise",
+        "text": "GDG combines geological, technical and environmental analysis to inform decisions.",
+        "tag": "Cross-disciplinary"
+      },
+      {
+        "title": "Analytical rigour",
+        "text": "Our analyses state their assumptions, sources and data limits.",
+        "tag": "Data and method"
+      },
+      {
+        "title": "Risk control",
+        "text": "We flag areas of concern and help prioritise action.",
+        "tag": "Anticipation"
+      },
+      {
+        "title": "Responsible support",
+        "text": "We tailor our support to each project and consider impacts on environments and communities.",
+        "tag": "Project support"
+      }
+    ],
+    "prioritiesTitle": "Our priorities in the field",
+    "priorities": [
+      {
+        "title": "Knowing the site",
+        "text": "Start from field observations to understand the site.",
+        "tag": "Geology"
+      },
+      {
+        "title": "Reading the risks",
+        "text": "Identify what may affect feasibility and project delivery.",
+        "tag": "Risks"
+      },
+      {
+        "title": "Minding impacts",
+        "text": "Take natural environments and communities into account.",
+        "tag": "Responsibility"
+      }
+    ]
+  },
+  "Expertise": {
+    "title": "Sustainable mining services, from deposit to rehabilitation",
+    "subtitle": "Geological expertise, engineering and environmental commitment for responsible mining in West Africa.",
+    "eyebrow": "Our mining services",
+    "discoverCta": "Explore our expertise",
+    "contactCta": "Contact us",
+    "domainsEyebrow": "Our mining expertise",
+    "domainsTitle": "Sustainable, high-performing mining solutions",
+    "domainsSubtitle": "Geological engineering and environmental management for a responsible industry.",
+    "tasksTitle": "Typical assignments",
+    "serviceCta": "Discuss this service",
+    "domains": [
+      {
+        "title": "Exploration and geology",
+        "summary": "Mapping, drilling and 3D modelling",
+        "headline": "Precise deposit modelling",
+        "text": "We combine geophysical methods and field expertise to locate, model and assess deposits.",
+        "tasks": [
+          "Airborne geophysical surveys",
+          "Deposit feasibility study",
+          "Resource modelling (JORC/NI 43-101)",
+          "Infill drilling campaigns"
+        ],
+        "scope": "From initial study to reserve assessment"
+      },
+      {
+        "title": "Extraction and engineering",
+        "summary": "Planning, operation and optimisation",
+        "headline": "Planned, controlled operations",
+        "text": "We help design and organise operations based on reliable data.",
+        "tasks": [
+          "Mine plans",
+          "Production planning",
+          "Recovery optimisation",
+          "Site monitoring support"
+        ],
+        "scope": "From design to operation"
+      },
+      {
+        "title": "Mineral processing",
+        "summary": "Beneficiation processes and technology",
+        "headline": "Adding value to ore",
+        "text": "We study processes suited to the characteristics of the ore.",
+        "tasks": ["Sampling", "QA/QC monitoring", "Process studies", "Recovery analysis"],
+        "scope": "From sample to process selection"
+      },
+      {
+        "title": "Rehabilitation and environment",
+        "summary": "Site restoration and biodiversity",
+        "headline": "Preparing for closure",
+        "text": "We build impact management and restoration into the design stage.",
+        "tasks": [
+          "Baseline study",
+          "Water and soil management",
+          "Rehabilitation plan",
+          "Environmental monitoring"
+        ],
+        "scope": "From baseline to closure"
+      }
+    ],
+    "cycleTitle": "A six-step support cycle",
+    "cycleSubtitle": "From the first geological insight to responsible site closure.",
+    "stepLabel": "Step",
+    "deliverableLabel": "Expected deliverable",
+    "progressLabel": "Cycle progress",
+    "steps": [
+      {
+        "title": "Scoping and feasibility",
+        "text": "Review of preliminary potential, logistical constraints and objectives.",
+        "deliverable": "Scoping report and pre-feasibility study (PFS)."
+      },
+      {
+        "title": "Exploration and geology",
+        "text": "Fieldwork, sampling and drilling to understand the deposit.",
+        "deliverable": "Geological model and resource estimate."
+      },
+      {
+        "title": "Engineering and design",
+        "text": "Technical choices and project sizing.",
+        "deliverable": "Engineering file and mine plan."
+      },
+      {
+        "title": "Permits and financing",
+        "text": "Preparation of regulatory and financial files.",
+        "deliverable": "Permit and financing applications."
+      },
+      {
+        "title": "Construction and operation",
+        "text": "Monitoring of works, production and quality.",
+        "deliverable": "Dashboards and QA/QC reports."
+      },
+      {
+        "title": "Closure and rehabilitation",
+        "text": "Site restoration and post-mining monitoring.",
+        "deliverable": "Closure and rehabilitation plan."
+      }
+    ],
+    "solutionsEyebrow": "What we bring",
+    "solutionsTitle": "Practical solutions for every stakeholder",
+    "solutions": [
+      {
+        "title": "Geological studies",
+        "text": "Better deposit knowledge to reduce investment risk.",
+        "audience": ["Operator", "Investor"]
+      },
+      {
+        "title": "Engineering and planning",
+        "text": "Mine plans designed to improve recovery.",
+        "audience": ["Operator"]
+      },
+      {
+        "title": "Permits and ESG compliance",
+        "text": "Administrative support and sustainability standards.",
+        "audience": ["Investor", "State"]
+      },
+      {
+        "title": "Environment",
+        "text": "Water, biodiversity and rehabilitation from day one.",
+        "audience": ["Communities", "State"]
+      },
+      {
+        "title": "Financial structuring",
+        "text": "Technical support for fundraising and due diligence.",
+        "audience": ["Investor"]
+      },
+      {
+        "title": "Training and transfer",
+        "text": "Building the skills of local teams.",
+        "audience": ["State", "Operator"]
+      }
+    ],
+    "projectsEyebrow": "Our work",
+    "projectsTitle": "Mining projects followed in the field",
+    "projectsText": "From bauxite to gold, GDG supports Guinea’s mining players with practical, sustainable solutions.",
+    "projectsCta": "Discover our projects",
+    "projectsImageAlt": "Bauxite plateau in Boké"
+  },
+  "References": {
+    "title": "Our references",
+    "subtitle": "Field projects in geology, mining and the environment.",
+    "eyebrow": "Our reference projects",
+    "categories": {
+      "all": "All",
+      "geology": "Geology",
+      "resources": "Resources",
+      "environment": "Environment",
+      "risks": "Risks"
+    },
+    "categoryTexts": {
+      "geology": "Mapping and field observations.",
+      "resources": "Mineral potential and uncertainties.",
+      "environment": "Water, soils, communities and impact monitoring.",
+      "risks": "Identification and priority measures."
+    },
+    "fields": {
+      "period": "Period",
+      "place": "Location",
+      "client": "Client",
+      "domain": "Field"
+    },
+    "gallery": { 
+      "close": "Close gallery", 
+      "prev": "Previous photo", 
+      "next": "Next photo" 
+    },
+    "toBeConfirmed": "To be confirmed",
+    "projects": [
+      {
+        "id": "gaoul",
+        "category": "geology",
+        "title": "1:50,000 geological mapping",
+        "text": "Geological mapping of the Gaoual–Koundara area.",
+        "place": "Gaoual–Koundara, Guinea"
+      },
+      {
+        "id": "sd-mining",
+        "category": "resources",
+        "title": "SD Mining feasibility study",
+        "text": "Permit site visit as part of the feasibility study, and presentation of the study.",
+        "place": "Boké / Boffa, Guinea",
+        "period": "2026",
+        "client": "SD Mining"
+      },
+      {
+        "id": "bauxite",
+        "category": "resources",
+        "title": "Bauxite reconnaissance",
+        "text": "Bauxite reconnaissance project.",
+        "place": "Gaoual, Guinea",
+        "period": "August 2026"
+      },
+      {
+        "id": "consultation",
+        "category": "environment",
+        "title": "Community consultation",
+        "text": "Consultation for the community development plan (PCL).",
+        "place": "Guinea"
+      },
+      {
+        "id": "littoral",
+        "category": "geology",
+        "title": "Black sand research",
+        "text": "Research project on the Guinean coastline.",
+        "place": "Guinean coast",
+        "period": "2022"
+      },
+      {
+        "id": "grm",
+        "category": "risks",
+        "title": "Feasibility study validation",
+        "text": "Validation of GRM’s feasibility study by GDG.",
+        "place": "Guinea",
+        "client": "GRM"
+      }
+    ],
+    "fieldTitle": "In the field",
+    "field": ["Sampling", "Mapping", "Waterways", "Vegetation", "Diamonds", "Prospecting pits"],
+    "approachTitle": "Our approach on every project",
+    "steps": ["Observe the field", "Analyse the data", "Assess the risks", "Support the decision"],
+    "ctaTitle": "Planning a project?",
+    "ctaText": "Let’s talk about your site and your needs.",
+    "ctaButton": "Contact us"
+  },
+  "Team": {
+    "title": "Our team",
+    "subtitle": "Complementary expertise working together for the success of your mining and environmental projects in Guinea.",
+    "eyebrow": "Excellence and commitment",
+    "membersTitle": "Our people",
+    "membersSubtitle": "A multidisciplinary team united by a shared passion for developing geological resources.",
+    "portraitPending": "Portrait to be provided",
+    "directorRole": "Managing Director",
+    "directorName": "Name to be confirmed",
+    "directorBio": "Biography to be written and approved by GDG management.",
+    "photoPending": "Photo to be provided",
+    "namePending": "First name Last name",
+    "bioPending": "Biography to be written",
+    "groups": [
+      {
+        "name": "Administration",
+        "roles": ["Administrative assistant"]
+      },
+      {
+        "name": "Consultants",
+        "roles": ["Senior consultant", "Environmental consultant", "Strategy consultant"]
+      },
+      {
+        "name": "Drilling operations",
+        "roles": ["Lead driller", "Assistant driller"]
+      },
+      {
+        "name": "Laboratory and geology",
+        "roles": [
+          "Analytical chemist",
+          "Mine geologist",
+          "Exploration geologist",
+          "Mapping geologist"
+        ]
+      }
+    ],
+    "spiritTitle": "Team spirit serving collective expertise",
+    "spiritText": "At GDG, our complementary skills are our greatest strength. Geology, drilling, chemistry and consulting work hand in hand to deliver integrated solutions.",
+    "contactCta": "Contact us",
+    "values": [
+      {
+        "title": "Multidisciplinarity",
+        "text": "Every aspect of the mining project covered."
+      },
+      {
+        "title": "Collaboration",
+        "text": "Constant exchange between field and laboratory."
+      },
+      {
+        "title": "Rigour",
+        "text": "Verified scientific expertise."
+      },
+      {
+        "title": "Responsibility",
+        "text": "Ethical and environmental commitment."
+      }
+    ],
+    "ctaTitle": "Let’s talk about your project"
+  },
+  "Contact": {
+    "title": "Contact us",
+    "subtitle": "Tell us about your project or ask us about our services.",
+    "formTitle": "Send us a message",
+    "required": "Fields marked with an asterisk (*) are required.",
+    "detailsTitle": "Our details",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "hoursValue": "Monday to Friday, 8:30 am to 5:30 pm (to be confirmed)",
+    "findTitle": "Find us",
+    "directions": "Directions",
+    "mapNotice": "Schematic map, location to be confirmed",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your full name",
+      "organisation": "Organisation",
+      "organisationPlaceholder": "Your organisation",
+      "email": "Email",
+      "emailPlaceholder": "name@example.com",
+      "phone": "Phone",
+      "phonePlaceholder": "Your phone number",
+      "domain": "Area of interest",
+      "domainPlaceholder": "Select an area",
+      "domains": [
+        "Geology and exploration",
+        "Feasibility and engineering",
+        "Environment and compliance",
+        "Social responsibility",
+        "Systems, quality and training"
+      ],
+      "message": "Message",
+      "messagePlaceholder": "Briefly describe your project or request.",
+      "consent": "By sending this message, you agree that GDG may use your details to reply.",
+      "submit": "Send message",
+      "unavailable": "Online sending is not available yet: your message was not sent. Please call us on (+224) 622 131 751."
+    }
   }
 }

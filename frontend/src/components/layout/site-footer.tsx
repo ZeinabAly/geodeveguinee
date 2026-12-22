@@ -1,5 +1,8 @@
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import { LocaleSwitcher } from './locale-switcher';
+import { navigation } from './navigation';
 
 export function SiteFooter() {
   const t = useTranslations('Footer');
@@ -9,8 +12,8 @@ export function SiteFooter() {
       <div className="mx-auto max-w-[1440px] px-5 pt-14 pb-8 sm:px-8 lg:px-24">
         <div className="grid grid-cols-1 gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           <div className="space-y-3">
-            <h2 className="text-[15px] font-semibold leading-[20px] text-white">
-              {t('companyName')}
+            <h2 className="w-fit rounded-sm bg-white p-2">
+              <Image src="/images/logo-gdg.png" alt={t('companyName')} width={146} height={57} />
             </h2>
             <p className="text-[13px] leading-[20px] text-[#cbd9e8]">{t('companyDescription')}</p>
           </div>
@@ -20,26 +23,13 @@ export function SiteFooter() {
               {t('navigationTitle')}
             </h2>
             <ul className="space-y-2.5 text-[13px] leading-[20px] text-[#cbd9e8]">
-              <li>
-                <a href="#presentation" className="transition-colors hover:text-white">
-                  {t('navLinks.presentation')}
-                </a>
-              </li>
-              <li>
-                <a href="#expertises" className="transition-colors hover:text-white">
-                  {t('navLinks.expertise')}
-                </a>
-              </li>
-              <li>
-                <a href="#realisations" className="transition-colors hover:text-white">
-                  {t('navLinks.references')}
-                </a>
-              </li>
-              <li>
-                <a href="#presentation" className="transition-colors hover:text-white">
-                  {t('navLinks.teams')}
-                </a>
-              </li>
+              {navigation.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="transition-colors hover:text-white">
+                    {t(`navLinks.${item.key}`)}
+                  </Link>
+                </li>
+              ))}
               <li>
                 <a href="#documentation" className="transition-colors hover:text-white">
                   {t('navLinks.brochure')}

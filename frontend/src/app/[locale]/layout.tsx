@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Poppins } from 'next/font/google';
+import { Inter, Lora, Montserrat, Poppins } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -15,6 +15,15 @@ const poppins = Poppins({
   variable: '--font-poppins',
   display: 'swap',
 });
+
+// Polices propres à certaines maquettes (pages intérieures).
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  variable: '--font-montserrat',
+  display: 'swap',
+});
+const lora = Lora({ subsets: ['latin'], variable: '--font-lora', display: 'swap' });
 
 interface LocaleLayoutProps {
   children: ReactNode;
@@ -50,7 +59,10 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={poppins.variable}>
+    <html
+      lang={locale}
+      className={`${poppins.variable} ${inter.variable} ${montserrat.variable} ${lora.variable}`}
+    >
       <body className="flex min-h-screen flex-col bg-white font-sans text-navy-950 antialiased">
         <NextIntlClientProvider>
           <SiteHeader />

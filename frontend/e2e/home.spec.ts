@@ -49,3 +49,34 @@ for (const width of [320, 390, 820, 1440]) {
     ).toBe(true);
   });
 }
+
+for (const path of ['presentation', 'expertise', 'references', 'equipe', 'contact']) {
+  test(`${path} exists in both languages and fits a 320px viewport`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 800 });
+    for (const prefix of ['', '/en']) {
+      const response = await page.goto(`${prefix}/${path}`);
+      expect(response?.status()).toBe(200);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      expect(
+        await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
+      ).toBe(true);
+    }
+  });
+}
+
+test('switching language keeps the selected project', async ({ page }) => {
+  await page.goto('/references');
+  await page.getByRole('button', { name: /reconnaissance bauxite/i }).click();
+  await page.getByRole('button', { name: 'en', exact: true }).first().click();
+  await expect(page).toHaveURL(/\/en\/references\?projet=bauxite/);
+  await expect(page.getByRole('heading', { name: 'Bauxite reconnaissance' })).toBeVisible();
+});
+
+test('contact form does not pretend to send', async ({ page }) => {
+  await page.goto('/contact');
+  await page.getByLabel(/nom et prénom/i).fill('Test');
+  await page.getByLabel(/e-mail \*/i).fill('test@example.com');
+  await page.getByLabel(/message \*/i).fill('Bonjour');
+  await page.getByRole('button', { name: /envoyer/i }).click();
+  await expect(page.getByRole('status')).toContainText('n’a pas été transmis');
+});

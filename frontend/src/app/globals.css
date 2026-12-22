@@ -2,21 +2,39 @@
 
 @theme inline {
   --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-team: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: var(--font-lora), ui-serif, Georgia, serif;
+
+  /* Couleurs principales : relevées sur le logo GDG */
+  --color-brand-600: #0058c0;
+  --color-brand-700: #00479b;
+  --color-leaf-600: #108818;
+  --color-sun-500: #f8b808;
+  --color-clay-600: #d9251c;
+
+  /* Neutres et déclinaisons du bleu */
   --color-navy-950: #0b2340;
   --color-navy-800: #203562;
-  --color-brand-600: #005ebd;
   --color-ice-100: #ddedfa;
   --color-surface-50: #f2f6f9;
+  --color-leaf-50: #e3f2e4;
   --color-border-200: #dce6ee;
   --color-slate-600: #526479;
   --color-slate-200: #cbd9e8;
-  --color-mint-300: #79d8bb;
+  --color-mint-300: #8fd694;
   --color-sky-300: #8ec8ed;
   --color-partner-900: #2c2626;
-}
 
-html {
-  scroll-behavior: smooth;
+  /* Règle graphique GDG : angles de 1 px (rounded-full reste réservé aux cercles) */
+  --radius-xs: 1px;
+  --radius-sm: 1px;
+  --radius-md: 1px;
+  --radius-lg: 1px;
+  --radius-xl: 1px;
+  --radius-2xl: 1px;
+  --radius-3xl: 1px;
+  --radius-4xl: 1px;
 }
 
 @keyframes partner-scroll {
@@ -45,4 +63,16 @@ html {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Apparition des bannières de page */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+.rise {
+  animation: rise 0.55s ease-out both;
 }

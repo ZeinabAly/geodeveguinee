@@ -3,6 +3,7 @@
 import { ArrowDownToLine } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useTranslations } from 'next-intl';
+import { ImmersiveHero } from '@/components/shared/immersive-hero';
 import { LinkButton } from '@/components/ui/button';
 
 interface KeyFigureItem {
@@ -14,89 +15,44 @@ export function HeroSection() {
   const tHero = useTranslations('Showcase.Hero');
   const tFigures = useTranslations('Showcase.KeyFigures');
   const prefersReducedMotion = useReducedMotion();
+  const accents = ['bg-[#035ec2]', 'bg-[#148b1c]', 'bg-[#f8bb16]', 'bg-[#e81a1f]'];
 
   const keyFigures = tFigures.raw('items') as KeyFigureItem[];
 
   return (
     <>
-      <section className="relative overflow-hidden bg-navy-950 text-white">
-        {/* Right-aligned mine photograph placeholder with Figma gradient veil */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[65%]"
-        >
-          <div className="flex h-full w-full items-center justify-end bg-[#153154] pr-10">
-            <div className="flex flex-col items-center gap-2 text-white/25"></div>
-          </div>
-          <div
-            className="absolute inset-0"
-            style={{
-              backgroundImage:
-                'linear-gradient(90deg, rgb(11, 35, 64) 0%, rgba(11, 35, 64, 0.78) 32%, rgba(11, 35, 64, 0.35) 68%, rgba(11, 35, 64, 0.25) 100%)',
-            }}
-          />
+      <ImmersiveHero image="mine" title={tHero('title')} subtitle={tHero('subtitle')} className='min-h-[520px]'>
+        <div className="mt-9 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
+          <LinkButton href="#expertises" variant="light" className="!h-14 !px-8">
+            {tHero('primaryCta')}
+          </LinkButton>
+          <LinkButton href="#documentation" variant="inverse" className="!h-14 !px-8">
+            {tHero('secondaryCta')} <ArrowDownToLine size={18} aria-hidden="true" />
+          </LinkButton>
         </div>
+      </ImmersiveHero>
 
-        <div className="relative mx-auto min-h-135 max-w-360 px-5 pt-2 pb-20 sm:min-h-0 sm:px-8 sm:pt-16 sm:pb-24 lg:px-24 lg:pt-20.25 lg:pb-28">
-          <motion.div
-            initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: 'easeOut' }}
-            className="max-w-171.25 space-y-6"
-          >
-            <h1 className="text-[36px] font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-[48px] lg:text-[64px] lg:leading-18">
-              {tHero('title')}
-            </h1>
-            <p className="max-w-[560px] text-[15px] leading-[25px] text-[#ddedfa] sm:text-[17px] sm:leading-[27px]">
-              {tHero('subtitle')}
-            </p>
-            <div className="flex flex-col items-start gap-3 pt-2 sm:flex-row sm:flex-wrap">
-              <LinkButton
-                href="#expertises"
-                variant="light"
-                className="w-full max-w-[238px] sm:w-auto"
-              >
-                {tHero('primaryCta')}
-              </LinkButton>
-              <LinkButton
-                href="#documentation"
-                variant="inverse"
-                className="w-full max-w-[238px] sm:w-auto"
-              >
-                {tHero('secondaryCta')} <ArrowDownToLine size={18} />
-              </LinkButton>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
+      {/* Chiffres clés en carte chevauchant la photo */}
       <section
         aria-label={tFigures('eyebrow')}
-        className="bg-gradient-to-r from-[#203562] from-[49.5%] to-[#0b2340] to-[96.15%] text-white"
+        className="relative z-10 -mt-12 px-5 sm:px-8 lg:px-24"
       >
-        <div className="mx-auto max-w-[1440px] px-5 py-7 sm:px-8 lg:px-24">
-          <p className="mb-5 text-[12px] font-semibold leading-[17px] tracking-wider text-[#ddedfa] uppercase">
-            {tFigures('eyebrow')}
-          </p>
-          <div className="grid grid-cols-2 gap-6 sm:gap-8 lg:grid-cols-4 lg:gap-0">
-            {keyFigures.map((item, index) => (
-              <motion.div
-                key={item.label}
-                initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.4, delay: index * 0.08 }}
-                className={`flex flex-col justify-center ${
-                  index > 0 ? 'lg:border-l lg:border-white/25 lg:pl-6' : ''
-                }`}
-              >
-                <span className="text-[34px] font-bold leading-[40px] tracking-[-0.02em] text-white sm:text-[43px] sm:leading-[45px]">
-                  {item.value}
-                </span>
-                <span className="mt-2 text-[12px] leading-[16px] text-[#ddedfa]">{item.label}</span>
-              </motion.div>
-            ))}
-          </div>
+        <div className="mx-auto grid max-w-312 grid-cols-2 gap-px overflow-hidden rounded-sm bg-border-200 shadow-2xl lg:grid-cols-4 text-center">
+          {keyFigures.map((item, index) => (
+            <motion.div
+              key={item.label}
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.4, delay: index * 0.08 }}
+              className="bg-blue-950 p-6 sm:p-8"
+            >
+              <span className="block text-4xl font-bold tracking-tight text-white sm:text-5xl">
+                {item.value}
+              </span>
+              <span className="mt-2 block text-sm text-slate-100">{item.label}</span>
+            </motion.div>
+          ))}
         </div>
       </section>
     </>

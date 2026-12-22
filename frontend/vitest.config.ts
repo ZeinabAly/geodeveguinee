@@ -9,6 +9,8 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
     include: ['src/**/*.test.{ts,tsx}'],
+    // next-intl importe next/navigation sans extension : Vite doit le traiter.
+    server: { deps: { inline: ['next-intl'] } },
   },
   resolve: {
     alias: {
