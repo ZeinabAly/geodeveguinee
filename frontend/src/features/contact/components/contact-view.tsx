@@ -21,7 +21,7 @@ export function ContactView() {
 
   return (
     <div className='bg-surface-50'>
-      <ImmersiveHero image="equipe-terrain" title={t('title')} subtitle={t('subtitle')} className="min-h-[440px]" />
+      <ImmersiveHero image="equipe-terrain" eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} className="min-h-[440px]" />
 
       <section className={`${container} grid gap-10 py-16 lg:grid-cols-[1fr_1fr] lg:gap-10 lg:py-20`}>
         <div className='bg-white p-10 shadow-lg'>

@@ -80,3 +80,13 @@ body{
 .rise {
   animation: rise 0.55s ease-out both;
 }
+
+.partner-marquee {
+  animation: partner-marquee 30s linear infinite;
+}
+
+@keyframes partner-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -3,7 +3,7 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { LocaleSwitcher } from './locale-switcher';
 import { navigation } from './navigation';
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, ArrowDownToLine } from 'lucide-react';
 
 export function SiteFooter() {
   const t = useTranslations('Footer');
@@ -105,7 +105,7 @@ export function SiteFooter() {
               className="inline-flex items-center gap-3 border-b border-[#70a982] pb-2 text-sm font-semibold text-white transition-colors duration-200 hover:text-[#8fcca0]"
             >
               {t('downloadPdf')}
-              <ArrowDown aria-hidden="true" className="size-4" />
+              <ArrowDownToLine size={18} aria-hidden="true" />
             </a>
           </div>
         </div>

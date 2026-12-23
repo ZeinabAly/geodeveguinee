@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'motion/react';
 import { useTranslations } from 'next-intl';
 import { Photo } from '@/components/shared/photo';
 import { LinkButton } from '@/components/ui/button';
+import { ArrowDown, ArrowDownToLine } from 'lucide-react';
 
 export function ContactBannerSection() {
   const t = useTranslations('Showcase.ContactBanner');
@@ -35,8 +36,9 @@ export function ContactBannerSection() {
             <LinkButton href="/contact" variant="light" className="!px-7">
               {t('primaryCta')}
             </LinkButton>
-            <LinkButton href="#documentation" variant="inverse" className="!px-6">
+            <LinkButton href="/brochure-gdg.pptx" variant="inverse" className="!px-6">
               {t('secondaryCta')}
+              <ArrowDownToLine size={18} aria-hidden="true" />
             </LinkButton>
           </div>
         </motion.div>

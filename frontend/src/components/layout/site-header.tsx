@@ -11,7 +11,7 @@ import { navigation } from './navigation';
 
 // À remplacer par les vraies coordonnées de GDG.
 const contact = {
-  phone: '+224 000 00 00 00',
+  phone: '+224 622 131 751',
   email: 'contact@example.com',
   address: 'Conakry, Guinée',
 };

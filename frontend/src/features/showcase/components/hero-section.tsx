@@ -26,7 +26,7 @@ export function HeroSection() {
           <LinkButton href="#expertises" variant="light" className="!h-14 !px-8">
             {tHero('primaryCta')}
           </LinkButton>
-          <LinkButton href="#documentation" variant="inverse" className="!h-14 !px-8">
+          <LinkButton href="/brochure-gdg.pptx" variant="inverse" className="!h-14 !px-8">
             {tHero('secondaryCta')} <ArrowDownToLine size={18} aria-hidden="true" />
           </LinkButton>
         </div>

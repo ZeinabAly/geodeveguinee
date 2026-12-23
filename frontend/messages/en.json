@@ -14,7 +14,9 @@
     "teams": "Teams",
     "contactCta": "Contact us",
     "switchLocaleLabel": "Switch language",
-    "brochure": "Brochure"
+    "brochure": "Brochure",
+    "phone":"(+224) 622 131 751",
+    "email" :"contact@gdg.example"
   },
   "Showcase": {
     "Hero": {
@@ -56,7 +58,7 @@
     },
     "Projects": {
       "title": "Our projects",
-      "allProjectsCta": "All projects  →",
+      "allProjectsCta": "All projects",
       "prevLabel": "Previous project",
       "nextLabel": "Next project",
       "imagePlaceholder": "Project photograph",
@@ -127,7 +129,7 @@
     "MiningCycle": {
       "title": "The lifecycle of a mining project",
       "subtitle": "Six stages, from initial field assessment to site rehabilitation",
-      "cta": "Our approach  →",
+      "cta": "Our approach",
       "diagramPlaceholder": "Original illustration · six stages",
       "stepsCount": "06",
       "stepsLabel": "Stages",
@@ -168,7 +170,7 @@
       "title": "Let’s discuss your project",
       "subtitle": "Let’s talk about your needs and the next stage of your mining project",
       "primaryCta": "Contact us",
-      "secondaryCta": "Download brochure  ↓"
+      "secondaryCta": "Download brochure"
     }
   },
   "Footer": {
@@ -199,6 +201,7 @@
     "about1": "GDG is a Guinean consulting firm in geology, mining, environment and social responsibility. We study the subsurface, analyse resources and assess risks to inform decisions on mining projects",
     "about2": "We support project developers, mining companies, investors, local communities and public authorities. Our recommendations reflect field realities, regulatory requirements and environmental issues",
     "aboutImageAlt": "Team observing a rock outcrop",
+    "eyebrow":"Géo Dévéloppement Guinée",
     "domainsTitle": "Our areas of work",
     "domains": [
       {
@@ -647,6 +650,7 @@
     "formTitle": "Send us a message",
     "required": "Fields marked with an asterisk (*) are required",
     "detailsTitle": "Our details",
+    "eyebrow": "LET'S TALK ABOUT YOUR PROJECT",
     "address": "Address",
     "phone": "Phone",
     "email": "Email",

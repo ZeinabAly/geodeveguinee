@@ -61,9 +61,6 @@ export function PresentationSection() {
                   sizes="(min-width: 1024px) 55vw, 100vw"
                   className="h-full w-full"
                 />
-                <span className="absolute bottom-4 left-4 bg-[#0b2340] px-3 py-1.5 text-[10px] font-semibold tracking-wider text-white uppercase">
-                  {t('imageCaption')}
-                </span>
               </div>
             </div>
           </motion.div>

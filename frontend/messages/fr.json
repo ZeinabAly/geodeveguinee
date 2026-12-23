@@ -14,7 +14,9 @@
     "teams": "Équipes",
     "contactCta": "Nous contacter",
     "switchLocaleLabel": "Changer de langue",
-    "brochure": "Brochure"
+    "brochure": "Brochure",
+    "phone":"(+224) 622 131 751",
+    "email" :"contact@gdg.example"
   },
   "Showcase": {
     "Hero": {
@@ -167,7 +169,7 @@
       "title": "Parlons de votre projet",
       "subtitle": "Échangeons sur vos besoins et la prochaine étape de votre projet minier",
       "primaryCta": "Nous contacter",
-      "secondaryCta": "Télécharger la brochure  ↓"
+      "secondaryCta": "Télécharger la brochure"
     }
   },
   "Footer": {
@@ -672,6 +674,7 @@
     "findTitle": "Nous trouver",
     "directions": "Itinéraire",
     "mapNotice": "Plan schématique, emplacement à confirmer",
+    "eyebrow":"PARLONS DE VOTRE PROJET ",
     "form": {
       "name": "Nom et prénom",
       "namePlaceholder": "Votre nom et prénom",
