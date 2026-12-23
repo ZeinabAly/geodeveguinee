@@ -19,7 +19,7 @@ export function PresentationSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.45 }}
-            className="space-y-5 lg:col-span-6 text-justify"
+            className="space-y-5 lg:col-span-5 text-justify"
           >
             <p className="text-[12px] font-semibold leading-[17px] tracking-wider text-[var(--color-brand-600)] uppercase">
               {t('eyebrow')}
@@ -45,26 +45,23 @@ export function PresentationSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="relative p-6 lg:col-span-6"
+            className="pr-4 pb-4 sm:pr-6 sm:pb-6 lg:col-span-6"
           >
-            {/* Demi-cercles, comme sur la page Présentation */}
-            <span
-              aria-hidden="true"
-              className="absolute -top-7 left-0 size-36 rounded-t-full bg-brand-600"
-            />
-            <span
-              aria-hidden="true"
-              className="absolute right-0 -bottom-1 size-36 rounded-b-full bg-leaf-600"
-            />
-            <div className="relative aspect-[686/435] w-full overflow-hidden rounded-sm shadow-xl">
-              <Photo
-                name="equipe-terrain"
-                alt={t('imagePlaceholder')}
-                sizes="(min-width: 1024px) 55vw, 100vw"
-                className="h-full w-full"
+            <div className="group relative aspect-[686/435] w-full">
+              {/* Cadre décalé derrière la photo */}
+              <span
+                aria-hidden="true"
+                className="absolute inset-0 translate-x-4 translate-y-4 border-[3px] border-brand-600 transition-transform duration-500 group-hover:translate-x-6 group-hover:translate-y-6 motion-reduce:transition-none sm:translate-x-6 sm:translate-y-6 sm:group-hover:translate-x-8 sm:group-hover:translate-y-8"
               />
-              <div className="absolute bottom-4 left-4 rounded-sm bg-[#0b2340] px-2.5 py-1.5">
-                <span className="block text-[10px] font-semibold leading-[15px] tracking-wider text-white uppercase">
+              {/* Photo */}
+              <div className="relative h-full w-full overflow-hidden bg-[#153154] shadow-xl">
+                <Photo
+                  name="equipe-terrain"
+                  alt={t('imagePlaceholder')}
+                  sizes="(min-width: 1024px) 55vw, 100vw"
+                  className="h-full w-full"
+                />
+                <span className="absolute bottom-4 left-4 bg-[#0b2340] px-3 py-1.5 text-[10px] font-semibold tracking-wider text-white uppercase">
                   {t('imageCaption')}
                 </span>
               </div>

@@ -52,7 +52,7 @@
       "paragraph2": "De l’exploration à la réhabilitation, nous aidons les porteurs de projets à fiabiliser leurs données, à éclairer leurs décisions et à intégrer les enjeux du terrain.",
       "cta": "Lire plus",
       "imagePlaceholder": "Équipe sur le terrain",
-      "imageCaption": "VISUEL ILLUSTRATIF"
+      "imageCaption": ""
     },
     "Projects": {
       "title": "Nos réalisations",
@@ -88,17 +88,32 @@
         {
           "number": "01",
           "title": "Dialogue",
-          "description": "Le dialogue avec les communautés."
+          "description": "Le dialogue avec les communautés.",
+          "points": [
+            "Écouter les attentes des riverains",
+            "Expliquer les projets avec des mots simples",
+            "Prendre en compte les préoccupations exprimées"
+          ]
         },
         {
           "number": "02",
           "title": "Transparence",
-          "description": "La transparence dans le suivi des engagements."
+          "description": "La transparence dans le suivi des engagements.",
+          "points": [
+            "Partager les informations utiles",
+            "Suivre les engagements pris",
+            "Rendre compte des avancées et des difficultés"
+          ]
         },
         {
           "number": "03",
           "title": "Engagement",
-          "description": "La participation des acteurs locaux."
+          "description": "La participation des acteurs locaux.",
+          "points": [
+            "Associer les acteurs locaux aux échanges",
+            "Valoriser la connaissance du terrain",
+            "Construire des solutions ensemble"
+          ]
         }
       ]
     },
@@ -287,7 +302,12 @@
         "text": "Prendre en compte les milieux naturels et les communautés.",
         "tag": "Responsabilité"
       }
-    ]
+    ],
+    "teamEyebrow": "Notre équipe",
+    "teamTitle": "Des personnes engagées sur le terrain",
+    "teamText": "Derrière chaque projet, une équipe qui met ses compétences en commun pour répondre à vos besoins.",
+    "teamCta": "Découvrir l’équipe",
+    "teamImageAlt": "L’équipe GDG sur le terrain"
   },
   "Expertise": {
     "title": "Des services miniers durables, du gisement à la réhabilitation",

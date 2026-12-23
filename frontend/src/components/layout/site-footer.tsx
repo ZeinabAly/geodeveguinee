@@ -9,64 +9,116 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-[#0b2340] text-white">
-      <div className="mx-auto max-w-[1440px] px-5 pt-14 pb-8 sm:px-8 lg:px-24">
-        <div className="grid grid-cols-1 gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-          <div className="space-y-3">
-            <h2 className="w-fit rounded-sm bg-white p-2">
-              <Image src="/images/logo-gdg.png" alt={t('companyName')} width={146} height={57} />
-            </h2>
-            <p className="text-[13px] leading-[20px] text-[#cbd9e8]">{t('companyDescription')}</p>
+      <div className="mx-auto max-w-[1440px] px-5 pt-16 sm:px-8 lg:px-24">
+
+        {/* Partie principale */}
+        <div className="grid grid-cols-1 gap-12 border-b border-white/15 pb-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1fr_0.9fr] lg:gap-12">
+
+          {/* Identité de l'entreprise */}
+          <div className="flex flex-col items-start">
+            <Link href="/" className="mb-5 inline-flex items-center">
+              <Image
+                src="/images/logo-gdg.png"
+                alt={t('companyName')}
+                width={160}
+                height={65}
+                className="h-auto w-[130px] object-contain bg-white -skew-x-12 py-3 px-5"
+              />
+            </Link>
+
+            <p className="max-w-[300px] text-sm leading-7 text-[#f2f2f2]/80">
+              {t('companyDescription')}
+            </p>
+
+            <div className="mt-6 h-[3px] w-12 rounded-full bg-[#70a982]" />
           </div>
 
-          <div className="space-y-3">
-            <h2 className="text-[15px] font-semibold leading-[20px] text-white">
+          {/* Navigation */}
+          <div>
+            <h2 className="mb-6 text-sm font-bold uppercase tracking-[0.12em] text-white">
               {t('navigationTitle')}
             </h2>
-            <ul className="space-y-2.5 text-[13px] leading-[20px] text-[#cbd9e8]">
+
+            <ul className="space-y-3.5 text-sm text-[#f2f2f2]/80">
               {navigation.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="transition-colors hover:text-white">
+                  <Link
+                    href={item.href}
+                    className="transition-colors duration-200 hover:text-[#8fcca0]"
+                  >
                     {t(`navLinks.${item.key}`)}
                   </Link>
                 </li>
               ))}
+
               <li>
-                <a href="#documentation" className="transition-colors hover:text-white">
+                <a
+                  href="#documentation"
+                  className="transition-colors duration-200 hover:text-[#8fcca0]"
+                >
                   {t('navLinks.brochure')}
                 </a>
               </li>
             </ul>
           </div>
 
-          <div id="coordonnees" className="space-y-3">
-            <h2 className="text-[15px] font-semibold leading-[20px] text-white">
+          {/* Coordonnées */}
+          <div id="coordonnees">
+            <h2 className="mb-6 text-sm font-bold uppercase tracking-[0.12em] text-white">
               {t('contactTitle')}
             </h2>
-            <div className="space-y-3 text-[13px] leading-[20px] text-[#cbd9e8]">
+
+            <div className="space-y-5 text-sm leading-6 text-[#f2f2f2]/80">
               <p>{t('address')}</p>
-              <p>{t('phone')}</p>
-              <p>{t('email')}</p>
+              <p>
+                <a
+                  href={`tel:${t('phone').replace(/[^+\d]/g, '')}`}
+                  className="transition-colors hover:text-[#8fcca0]"
+                >
+                  {t('phone')}
+                </a>
+              </p>
+              <p>
+                <a
+                  href={`mailto:${t('email')}`}
+                  className="break-all transition-colors hover:text-[#8fcca0]"
+                >
+                  {t('email')}
+                </a>
+              </p>
             </div>
           </div>
 
-          <div id="documentation" className="space-y-3">
-            <h2 className="text-[15px] font-semibold leading-[20px] text-white">
+          {/* Documentation */}
+          <div id="documentation">
+            <h2 className="mb-6 text-sm font-bold uppercase tracking-[0.12em] text-white">
               {t('documentationTitle')}
             </h2>
-            <p className="text-[13px] leading-[20px] text-[#cbd9e8]">{t('brochureTitle')}</p>
+
+            <p className="mb-5 text-sm leading-6 text-[#f2f2f2]/80">
+              {t('brochureTitle')}
+            </p>
+
             <a
               href="#documentation"
-              className="inline-block text-[13px] font-semibold leading-[20px] text-white transition-colors hover:text-[#ddedfa]"
+              className="inline-flex items-center gap-3 border-b border-[#70a982] pb-2 text-sm font-semibold text-white transition-colors duration-200 hover:text-[#8fcca0]"
             >
               {t('downloadPdf')}
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
 
-        <div className="flex flex-col items-start justify-between gap-4 border-t border-white/22 pt-6 text-[11px] leading-[16px] text-[#cbd9e8] sm:flex-row sm:items-center">
-          <span>{t('legal')}</span>
-          <span>{t('copyright')}</span>
-          <LocaleSwitcher className="!text-[11px]" />
+        {/* Barre inférieure */}
+        <div className="flex flex-col gap-5 py-7 text-xs text-[#cbd9e8]/70 sm:flex-row sm:items-center sm:justify-between">
+
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span>{t('copyright')}</span>
+            <span className="hidden h-3 w-px bg-white/20 sm:block" />
+            <span>{t('legal')}</span>
+          </div>
+
+          <LocaleSwitcher className="!text-xs" />
         </div>
       </div>
     </footer>

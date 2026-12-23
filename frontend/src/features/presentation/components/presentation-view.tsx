@@ -40,11 +40,12 @@ export function PresentationView() {
           {/* Demi-cercles décalés de la maquette */}
           <span className="absolute top-0 left-0 h-32 w-32 rounded-t-full bg-brand-600" />
           <span className="absolute right-0 bottom-0 h-32 w-32 rounded-b-full bg-brand-700" />
+
           <Photo
             name="equipe-terrain"
             alt={t('aboutImageAlt')}
             sizes="(min-width: 1024px) 45vw, 100vw"
-            className="aspect-[5/3] rounded-sm"
+            className="aspect-[5/3] rounded-sm shadow-lg"
           />
         </Reveal>
       </section>
@@ -73,25 +74,35 @@ export function PresentationView() {
         </div>
       </section>
 
-      <section className="bg-surface-50 py-6">
-        <div className={`${container} grid gap-8 lg:grid-cols-[1fr_4fr]`}>
-          <div className="self-center">
-            <h2 className="text-lg font-bold text-navy-950 uppercase">{t('environmentTitle')}</h2>
-            <span className="mt-3 block h-0.5 w-9 bg-leaf-600" />
-            <p className="mt-4 inline-block rounded-sm bg-navy-950 px-4 py-2 text-xs font-bold text-white uppercase">
-              {t('environmentTag')}
-            </p>
+          
+    <section className="overflow-hidden bg-surface-50 py-16 lg:py-20">
+        <div className={container}>
+          <div className="text-center">
+            <p className="text-xs font-bold tracking-widest text-leaf-600 uppercase">{t('environmentTag')}</p>
+            <h2 className="mt-3 text-3xl font-editorial font-bold tracking-tight text-navy-950">
+              {t('environmentTitle')}
+            </h2>
           </div>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+          <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {items('environment').map((item, index) => (
               <Reveal key={item.title} delay={index * 0.08} className="group">
-                <Photo
-                  name={environmentImages[index]}
-                  alt=""
-                  sizes="(min-width: 1024px) 20vw, 50vw"
-                  className="h-40 [clip-path:polygon(18%_0,100%_0,82%_100%,0_100%)]"
-                />
-                <h3 className="mt-4 text-sm font-bold text-navy-950 uppercase">{item.title}</h3>
+                {/* Photo posée sur un cadre décalé, une seule couleur */}
+                <div className="relative mr-3 h-44 -skew-x-7">
+                  <span
+                    aria-hidden="true"
+                    className="absolute inset-0 translate-x-3 translate-y-3 border-2 border-navy-950/25 transition-transform duration-500 group-hover:translate-x-4 group-hover:translate-y-4 motion-reduce:transition-none"
+                  />
+                  <div className="relative h-full overflow-hidden bg-navy-950">
+                    <Photo
+                      name={environmentImages[index]}
+                      alt=""
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                      className="h-full w-full"
+                    />
+                  </div>
+                </div>
+                <h3 className="mt-7 text-base font-bold text-navy-950">{item.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-600">{item.text}</p>
               </Reveal>
             ))}
@@ -99,71 +110,51 @@ export function PresentationView() {
         </div>
       </section>
 
-      <section className="bg-surface-50 py-20 text-center">
+      <section className="bg-white py-16 lg:py-20">
         <div className={container}>
-          <h2 className="text-3xl font-editorial font-bold text-navy-950">{t('missionTitle')}</h2>
-          <p className="mt-3 text-slate-600">{t('missionSubtitle')}</p>
-          <div className="mt-12 grid gap-8 md:grid-cols-3">
+          <div className="text-center">
+            <h2 className="font-editorial text-3xl font-bold text-navy-950 sm:text-4xl">{t('missionTitle')}</h2>
+            <p className="mx-auto mt-3 max-w-150 text-slate-600">{t('missionSubtitle')}</p>
+          </div>
+
+          <ol className="mt-12 grid border-y border-border-200 md:grid-cols-3 md:divide-x md:divide-border-200">
             {items('mission').map((item, index) => (
-              <Reveal key={item.title} delay={index * 0.1}>
-                <div className="relative" style={{ color: missionColors[index] }}>
-                  {/* Arc ouvert, numéro et connecteur en L de la maquette */}
-                  <div className="relative mx-auto size-44">
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 176 176"
-                      className="absolute inset-0 fill-none stroke-current opacity-50"
-                    >
-                      <path d="M163 66A78 78 0 1 0 163 110" strokeWidth="2" />
-                      <circle cx="163" cy="66" r="3" className="fill-current" />
-                      <circle cx="163" cy="110" r="3" className="fill-current" />
-                    </svg>
-                    <span className="absolute inset-6 flex items-center justify-center rounded-full bg-current shadow-xl">
-                      <span className="text-4xl font-bold text-white">0{index + 1}</span>
-                    </span>
-                  </div>
+              <li key={item.title} className="border-b border-border-200 last:border-b-0 md:border-b-0">
+                <Reveal delay={index * 0.1} className="group h-full px-2 py-8 md:px-8">
+                  <span aria-hidden="true" className="text-5xl font-bold text-navy-950/15">
+                    0{index + 1}
+                  </span>
                   <span
                     aria-hidden="true"
-                    className="absolute top-22 bottom-0 left-0 hidden w-[calc(50%-88px)] rounded-tl-[10px] border-t-2 border-l-2 border-current/50 lg:block"
+                    className="mt-4 block h-1 w-10 bg-leaf-600 transition-all duration-300 group-hover:w-20 motion-reduce:transition-none"
                   />
-                  <h3 className="mt-6 text-xl font-bold uppercase">{item.title}</h3>
-                  <p className="mx-auto mt-3 max-w-70 border-b-2 border-current/50 pb-5 text-sm leading-6 text-slate-600">
-                    {item.text}
-                  </p>
-                </div>
-              </Reveal>
+                  <h3 className="mt-5 text-xl font-bold text-navy-950">{item.title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-slate-600">{item.text}</p>
+                </Reveal>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
-      <section className={`${container} py-20 text-center`}>
-        <p className="text-xs font-bold tracking-wider text-brand-600 uppercase">
-          {t('orgEyebrow')}
-        </p>
-        <h2 className="mt-3 font-editorial text-4xl font-bold text-navy-950">{t('orgTitle')}</h2>
-        <p className="mt-3 text-slate-600">{t('orgSubtitle')}</p>
-        <Reveal className="mx-auto mt-8 w-fit rounded-sm border border-border-200 bg-white px-10 py-6 shadow-md">
-          <p className="text-xs font-bold text-brand-600 uppercase">{t('direction')}</p>
-          <p className="mt-2 text-xl font-bold">{t('director')}</p>
-          <p className="mt-2 flex items-center justify-center gap-2 text-sm text-slate-600">
-            <Network aria-hidden="true" className="size-4" />
-            {t('directionUnit')}
-          </p>
-        </Reveal>
-        <span className="mx-auto block h-8 w-px bg-slate-200" />
-        <ul className="grid grid-cols-2 gap-2 border-t border-slate-200 pt-4 sm:grid-cols-5 xl:grid-cols-10">
-          {Array.from({ length: 10 }, (_, index) => (
-            <li
-              key={index}
-              className="rounded-sm border border-border-200 px-1 py-6 text-xs font-semibold transition-colors hover:border-brand-600"
-            >
-              <User aria-hidden="true" className="mx-auto mb-3 size-5 text-brand-600" />
-              {t('member')}
-            </li>
-          ))}
-        </ul>
-      </section>
+<section className="relative isolate overflow-hidden bg-navy-950 py-24 text-center text-white lg:py-32">
+  {/* Photo de fond, assombrie */}
+  <div aria-hidden="true" className="absolute inset-0 -z-10">
+    <Photo name="equipe-terrain" alt="" sizes="100vw" className="h-full w-full" />
+    <div className="absolute inset-0 bg-navy-950/80" />
+  </div>
+
+  <Reveal className={container}>
+    <p className="text-xs font-bold tracking-widest text-[#7fdcb5] uppercase">{t('teamEyebrow')}</p>
+    <h2 className="mx-auto mt-4 max-w-2xl font-editorial text-3xl leading-tight font-bold sm:text-5xl">
+      {t('teamTitle')}
+    </h2>
+    <p className="mx-auto mt-5 max-w-xl leading-7 text-white/80">{t('teamText')}</p>
+    <LinkButton href="/equipe" variant="light" className="mt-9">
+      {t('teamCta')} <ArrowRight aria-hidden="true" className="size-4" />
+    </LinkButton>
+  </Reveal>
+</section>
 
       <section className="border-t-2 border-slate-200 bg-surface-50 py-16">
         <div className={container}>

@@ -88,17 +88,33 @@
         {
           "number": "01",
           "title": "Dialogue",
-          "description": "Dialogue with communities."
+          "description": "Dialogue with communities.",
+          "points": [
+            "Listen to residents’ expectations",
+            "Explain projects in plain language",
+            "Take concerns into account"
+          ]
         },
         {
           "number": "02",
           "title": "Transparency",
-          "description": "Transparency in tracking commitments."
+          "description": "Transparency in tracking commitments.",
+          "points": [
+            "Share useful information",
+            "Follow up on commitments",
+            "Report on progress and difficulties"
+
+          ]
         },
         {
           "number": "03",
           "title": "Engagement",
-          "description": "Participation of local stakeholders."
+          "description": "Participation of local stakeholders.",
+          "points": [
+              "Involve local stakeholders in discussions",
+              "Value local field knowledge",
+              "Build solutions together"
+          ]
         }
       ]
     },
@@ -287,7 +303,12 @@
         "text": "Take natural environments and communities into account.",
         "tag": "Responsibility"
       }
-    ]
+    ],
+    "teamEyebrow": "Our team",
+    "teamTitle": "People committed to fieldwork",
+    "teamText": "Behind every project is a team that combines its skills to meet your needs.",
+    "teamCta": "Meet the team",
+    "teamImageAlt": "The GDG team in the field"
   },
   "Expertise": {
     "title": "Sustainable mining services, from deposit to rehabilitation",

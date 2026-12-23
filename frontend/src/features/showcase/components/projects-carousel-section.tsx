@@ -75,7 +75,7 @@ export function ProjectsCarouselSection() {
         </div>
 
         <div id="realisations-carousel">
-          <div className="grid grid-cols-[1fr_4fr_1fr] items-center gap-2 sm:gap-4 md:grid-cols-[1fr_2fr_1fr] lg:gap-6">
+          <div className="grid grid-cols-[1fr_4fr_1fr] items-center gap-1 md:grid-cols-[1fr_2fr_1fr]">
             {sideCard(prevItem, handlePrev)}
 
             {/* Carte centrale : glisser avec le doigt sur mobile */}
