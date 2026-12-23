@@ -37,6 +37,10 @@
   --radius-4xl: 1px;
 }
 
+body{
+  overflow-x: hidden;
+}
+
 @keyframes partner-scroll {
   to {
     transform: translateX(-782px);

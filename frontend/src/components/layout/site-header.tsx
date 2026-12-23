@@ -32,12 +32,14 @@ export function SiteHeader() {
   // Texte blanc uniquement en haut de l'accueil, sur le hero sombre.
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
+    const onScroll = () =>
+    setScrolled((previous) => (previous ? window.scrollY > 8 : window.scrollY > 80));
+    // onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
@@ -100,7 +102,11 @@ export function SiteHeader() {
                 {t(item.key)}
               </Link>
             ))}
-            <a href="#documentation" className={`py-2 text-sm font-semibold hover:underline ${focusRing}`}>
+            <a
+              href="/brochure-gdg.pptx"
+              download="Brochure-GDG.pdf"
+              className={`py-2 text-sm font-semibold hover:underline ${focusRing}`}
+            >
               {t('brochure')}
             </a>
           </nav>
@@ -143,7 +149,7 @@ export function SiteHeader() {
               </Link>
             ))}
             <a
-              href="#documentation"
+              href="/brochure-gdg.pptx"
               onClick={() => setOpen(false)}
               className={`block border-t border-navy-950/10 py-3 text-sm font-semibold ${focusRing}`}
             >

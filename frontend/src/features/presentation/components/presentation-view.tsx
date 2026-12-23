@@ -26,12 +26,12 @@ export function PresentationView() {
 
   return (
     <div className="font-body">
-      <ImmersiveHero image="mine" title={t('title')} subtitle={t('subtitle')} className="h-[400px] text-left">
+      <ImmersiveHero image="mine" eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} className="h-[400px] text-left">
       </ImmersiveHero>
 
       
       <section className={`${container} grid items-center gap-14 py-20 lg:grid-cols-2`}>
-        <Reveal>
+        <Reveal className='text-justify'>
           <h2 className="text-3xl font-editorial font-bold text-brand-600">{t('aboutTitle')}</h2>
           <p className="mt-5 leading-7 text-slate-600">{t('about1')}</p>
           <p className="mt-5 leading-7 text-slate-600">{t('about2')}</p>
@@ -42,7 +42,7 @@ export function PresentationView() {
           <span className="absolute right-0 bottom-0 h-32 w-32 rounded-b-full bg-brand-700" />
 
           <Photo
-            name="equipe-terrain"
+            name="releves"
             alt={t('aboutImageAlt')}
             sizes="(min-width: 1024px) 45vw, 100vw"
             className="aspect-[5/3] rounded-sm shadow-lg"
@@ -75,7 +75,7 @@ export function PresentationView() {
       </section>
 
           
-    <section className="overflow-hidden bg-surface-50 py-16 lg:py-20">
+      <section className="overflow-hidden bg-surface-50 py-16 lg:py-20">
         <div className={container}>
           <div className="text-center">
             <p className="text-xs font-bold tracking-widest text-leaf-600 uppercase">{t('environmentTag')}</p>
@@ -117,7 +117,7 @@ export function PresentationView() {
             <p className="mx-auto mt-3 max-w-150 text-slate-600">{t('missionSubtitle')}</p>
           </div>
 
-          <ol className="mt-12 grid border-y border-border-200 md:grid-cols-3 md:divide-x md:divide-border-200">
+          <ol className="mt-12 grid border-y border-border-200 md:grid-cols-3 md:divide-x md:divide-border-200 text-justify">
             {items('mission').map((item, index) => (
               <li key={item.title} className="border-b border-border-200 last:border-b-0 md:border-b-0">
                 <Reveal delay={index * 0.1} className="group h-full px-2 py-8 md:px-8">
@@ -137,24 +137,24 @@ export function PresentationView() {
         </div>
       </section>
 
-<section className="relative isolate overflow-hidden bg-navy-950 py-24 text-center text-white lg:py-32">
-  {/* Photo de fond, assombrie */}
-  <div aria-hidden="true" className="absolute inset-0 -z-10">
-    <Photo name="equipe-terrain" alt="" sizes="100vw" className="h-full w-full" />
-    <div className="absolute inset-0 bg-navy-950/80" />
-  </div>
+      <section className="relative isolate overflow-hidden bg-navy-950 py-24 text-center text-white lg:py-32">
+        {/* Photo de fond, assombrie */}
+        <div aria-hidden="true" className="absolute inset-0 -z-10">
+          <Photo name="equipe-terrain" alt="" sizes="100vw" className="h-full w-full" />
+          <div className="absolute inset-0 bg-navy-950/80" />
+        </div>
 
-  <Reveal className={container}>
-    <p className="text-xs font-bold tracking-widest text-[#7fdcb5] uppercase">{t('teamEyebrow')}</p>
-    <h2 className="mx-auto mt-4 max-w-2xl font-editorial text-3xl leading-tight font-bold sm:text-5xl">
-      {t('teamTitle')}
-    </h2>
-    <p className="mx-auto mt-5 max-w-xl leading-7 text-white/80">{t('teamText')}</p>
-    <LinkButton href="/equipe" variant="light" className="mt-9">
-      {t('teamCta')} <ArrowRight aria-hidden="true" className="size-4" />
-    </LinkButton>
-  </Reveal>
-</section>
+        <Reveal className={container}>
+          <p className="text-xs font-bold tracking-widest text-[#7fdcb5] uppercase">{t('teamEyebrow')}</p>
+          <h2 className="mx-auto mt-4 max-w-2xl font-editorial text-3xl leading-tight font-bold sm:text-5xl">
+            {t('teamTitle')}
+          </h2>
+          <p className="mx-auto mt-5 max-w-xl leading-7 text-white/80">{t('teamText')}</p>
+          <LinkButton href="/equipe" variant="light" className="mt-9">
+            {t('teamCta')} <ArrowRight aria-hidden="true" className="size-4" />
+          </LinkButton>
+        </Reveal>
+      </section>
 
       <section className="border-t-2 border-slate-200 bg-surface-50 py-16">
         <div className={container}>

@@ -178,7 +178,7 @@ export function ExpertiseView() {
                 {domain.tasks.map((task) => (
                   <li
                     key={task}
-                    className="flex items-center gap-2 rounded-full bg-leaf-50 px-3.5 py-2 text-xs font-semibold text-navy-950"
+                    className="flex items-center gap-2 rounded-1 bg-leaf-50 px-3.5 py-2 text-xs font-semibold text-navy-950"
                   >
                     <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-leaf-600" />
                     {task}
@@ -188,7 +188,7 @@ export function ExpertiseView() {
 
               <div className="mt-6 flex flex-col gap-4 border-t border-border-200 pt-5 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-sm font-semibold text-navy-950">{domain.scope}</p>
-                <LinkButton href="/contact" className="shrink-0 !rounded-full !bg-leaf-600">
+                <LinkButton href="/contact" className="shrink-0 !rounded-1 !bg-leaf-600">
                   {t('serviceCta')} <ArrowRight aria-hidden="true" className="size-4" />
                 </LinkButton>
               </div>

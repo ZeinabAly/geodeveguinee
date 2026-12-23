@@ -12,7 +12,7 @@ export function PresentationSection() {
 
   return (
     <section id="presentation" className="bg-white py-16 sm:py-20 lg:py-24">
-      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-24">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-12">
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
@@ -45,7 +45,7 @@ export function PresentationSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="pr-4 pb-4 sm:pr-6 sm:pb-6 lg:col-span-6"
+            className="pr-4 pb-4 sm:pr-6 sm:pb-6 lg:col-span-7"
           >
             <div className="group relative aspect-[686/435] w-full">
               {/* Cadre décalé derrière la photo */}

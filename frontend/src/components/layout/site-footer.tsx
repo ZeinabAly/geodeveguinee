@@ -3,6 +3,7 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { LocaleSwitcher } from './locale-switcher';
 import { navigation } from './navigation';
+import { ArrowDown } from 'lucide-react';
 
 export function SiteFooter() {
   const t = useTranslations('Footer');
@@ -53,7 +54,7 @@ export function SiteFooter() {
 
               <li>
                 <a
-                  href="#documentation"
+                  href="/brochure-gdg.pptx"
                   className="transition-colors duration-200 hover:text-[#8fcca0]"
                 >
                   {t('navLinks.brochure')}
@@ -100,11 +101,11 @@ export function SiteFooter() {
             </p>
 
             <a
-              href="#documentation"
+              href="/brochure-gdg.pptx"
               className="inline-flex items-center gap-3 border-b border-[#70a982] pb-2 text-sm font-semibold text-white transition-colors duration-200 hover:text-[#8fcca0]"
             >
               {t('downloadPdf')}
-              <span aria-hidden="true">↗</span>
+              <ArrowDown aria-hidden="true" className="size-4" />
             </a>
           </div>
         </div>

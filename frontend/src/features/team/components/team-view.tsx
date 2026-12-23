@@ -10,7 +10,7 @@ import { LinkButton } from '@/components/ui/button';
 
 interface Group {
   name: string;
-  roles: string[];
+  members: { name: string; role: string; bio: string }[];
 }
 
 interface Value {
@@ -74,8 +74,8 @@ export function TeamView() {
           <div className={container}>
             <h3 className="text-center font-editorial font-bold text-3xl text-navy-950">{group.name}</h3>
             <ul className="mt-12 flex flex-wrap justify-center gap-x-10 gap-y-12">
-              {group.roles.map((role, index) => (
-                <li key={role} className="w-56">
+              {group.members.map((member, index) => (
+                <li key={`${member.name}-${index}`} className="w-56">
                   <Reveal delay={index * 0.07} className="group text-center">
                     <div className={`relative mx-auto size-44 ${groupTones[groupIndex]}`}>
                       <span
@@ -87,11 +87,11 @@ export function TeamView() {
                         <span className="text-[11px]">{t('photoPending')}</span>
                       </span>
                     </div>
-                    <p className="mt-5 text-lg font-bold text-navy-950">{t('namePending')}</p>
+                    <p className="mt-5 text-lg font-bold text-navy-950">{member.name}</p>
                     <p className="mt-1 text-xs font-bold tracking-wider text-brand-600 uppercase">
-                      {role}
+                      {member.role}
                     </p>
-                    <p className="mt-3 text-sm text-slate-600 italic">{t('bioPending')}</p>
+                    <p className="mt-2 text-xs leading-6 text-slate-600 italic font-semibold">{member.bio}</p>
                   </Reveal>
                 </li>
               ))}

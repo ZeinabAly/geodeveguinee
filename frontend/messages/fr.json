@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Géo Développement Guinée",
-    "description": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée."
+    "description": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée"
   },
   "Header": {
     "brand": "Géo Développement Guinée",
@@ -19,7 +19,7 @@
   "Showcase": {
     "Hero": {
       "title": "Des données du sous-sol aux décisions durables",
-      "subtitle": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée.",
+      "subtitle": "Géologie, mines, environnement, QA/QC et responsabilité sociale, au service des projets miniers en Guinée",
       "primaryCta": "Découvrir nos expertises",
       "secondaryCta": "Télécharger la brochure",
       "imagePlaceholder": "Photographie de la mine"
@@ -48,8 +48,8 @@
     "Presentation": {
       "eyebrow": "PRÉSENTATION DE GDG",
       "title": "Un partenaire à chaque étape du projet minier",
-      "paragraph1": "Géo Développement Guinée est un cabinet guinéen de conseil qui réunit des compétences en géologie, ingénierie minière, environnement et sciences sociales.",
-      "paragraph2": "De l’exploration à la réhabilitation, nous aidons les porteurs de projets à fiabiliser leurs données, à éclairer leurs décisions et à intégrer les enjeux du terrain.",
+      "paragraph1": "Géo Développement Guinée est un cabinet guinéen de conseil qui réunit des compétences en géologie, ingénierie minière, environnement et sciences sociales",
+      "paragraph2": "De l’exploration à la réhabilitation, nous aidons les porteurs de projets à fiabiliser leurs données, à éclairer leurs décisions et à intégrer les enjeux du terrain",
       "cta": "Lire plus",
       "imagePlaceholder": "Équipe sur le terrain",
       "imageCaption": ""
@@ -83,12 +83,12 @@
     },
     "Philosophy": {
       "title": "Notre philosophie",
-      "subtitle": "Nous privilégions le dialogue avec les communautés, la participation des acteurs locaux et la transparence dans le suivi des engagements.",
+      "subtitle": "Nous privilégions le dialogue avec les communautés, la participation des acteurs locaux et la transparence dans le suivi des engagements",
       "pillars": [
         {
           "number": "01",
           "title": "Dialogue",
-          "description": "Le dialogue avec les communautés.",
+          "description": "Le dialogue avec les communautés",
           "points": [
             "Écouter les attentes des riverains",
             "Expliquer les projets avec des mots simples",
@@ -98,7 +98,7 @@
         {
           "number": "02",
           "title": "Transparence",
-          "description": "La transparence dans le suivi des engagements.",
+          "description": "La transparence dans le suivi des engagements",
           "points": [
             "Partager les informations utiles",
             "Suivre les engagements pris",
@@ -108,7 +108,7 @@
         {
           "number": "03",
           "title": "Engagement",
-          "description": "La participation des acteurs locaux.",
+          "description": "La participation des acteurs locaux",
           "points": [
             "Associer les acteurs locaux aux échanges",
             "Valoriser la connaissance du terrain",
@@ -125,7 +125,7 @@
     },
     "MiningCycle": {
       "title": "Le cycle d’un projet minier",
-      "subtitle": "Six étapes, de la première lecture du terrain à la remise en état du site.",
+      "subtitle": "Six étapes, de la première lecture du terrain à la remise en état du site",
       "cta": "Notre démarche",
       "diagramPlaceholder": "Illustration originale · six étapes",
       "stepsCount": "06",
@@ -134,45 +134,45 @@
     },
     "Expertise": {
       "title": "Nos domaines d’expertise",
-      "subtitle": "Cinq domaines complémentaires pour éclairer les décisions à chaque phase d’un projet minier.",
+      "subtitle": "Cinq domaines complémentaires pour éclairer les décisions à chaque phase d’un projet minier",
       "items": [
         {
           "key": "geology",
           "title": "Géologie et exploration",
-          "description": "Caractériser les ressources à partir de travaux de terrain, d’analyses et de modèles géologiques."
+          "description": "Caractériser les ressources à partir de travaux de terrain, d’analyses et de modèles géologiques"
         },
         {
           "key": "feasibility",
           "title": "Faisabilité et ingénierie",
-          "description": "Évaluer la viabilité des projets et dimensionner les choix techniques, des ressources au dossier final."
+          "description": "Évaluer la viabilité des projets et dimensionner les choix techniques, des ressources au dossier final"
         },
         {
           "key": "environment",
           "title": "Environnement et conformité",
-          "description": "Évaluer les impacts, planifier leur atténuation et accompagner la conformité jusqu’à la fermeture."
+          "description": "Évaluer les impacts, planifier leur atténuation et accompagner la conformité jusqu’à la fermeture"
         },
         {
           "key": "social",
           "title": "Responsabilité sociale",
-          "description": "Structurer le dialogue, évaluer les impacts sociaux et accompagner le développement local."
+          "description": "Structurer le dialogue, évaluer les impacts sociaux et accompagner le développement local"
         },
         {
           "key": "systems",
           "title": "Systèmes, qualité et formation",
-          "description": "Structurer les données, fiabiliser les contrôles QA/QC et transmettre les savoir-faire."
+          "description": "Structurer les données, fiabiliser les contrôles QA/QC et transmettre les savoir-faire"
         }
       ]
     },
     "ContactBanner": {
       "title": "Parlons de votre projet",
-      "subtitle": "Échangeons sur vos besoins et la prochaine étape de votre projet minier.",
+      "subtitle": "Échangeons sur vos besoins et la prochaine étape de votre projet minier",
       "primaryCta": "Nous contacter",
       "secondaryCta": "Télécharger la brochure  ↓"
     }
   },
   "Footer": {
     "companyName": "Géo Développement Guinée",
-    "companyDescription": "Cabinet guinéen de conseil en géologie, mines, environnement et responsabilité sociale.",
+    "companyDescription": "Cabinet guinéen de conseil en géologie, mines, environnement et responsabilité sociale",
     "navigationTitle": "Navigation",
     "navLinks": {
       "presentation": "Présentation",
@@ -187,34 +187,35 @@
     "email": "contact@gdg.example · Adresse provisoire",
     "documentationTitle": "Documentation",
     "brochureTitle": "Brochure institutionnelle 2026",
-    "downloadPdf": "Télécharger le PDF  ↓",
+    "downloadPdf": "Télécharger le PDF",
     "legal": "Mentions légales",
     "copyright": "© 2026 GDG"
   },
   "Presentation": {
     "title": "Qui sommes-nous ?",
-    "subtitle": "Cabinet guinéen de conseil en géologie, mines et environnement, GDG accompagne les acteurs du secteur dans leurs décisions.",
+    "subtitle": "Cabinet guinéen de conseil en géologie, mines et environnement, GDG accompagne les acteurs du secteur dans leurs décisions",
     "aboutTitle": "À propos de GDG",
-    "about1": "GDG est un cabinet guinéen de conseil en géologie, mines, environnement et responsabilité sociale. Nous étudions le sous-sol, analysons les ressources et évaluons les risques pour éclairer les décisions liées aux projets miniers.",
-    "about2": "Nous accompagnons les promoteurs, les sociétés minières, les investisseurs, les collectivités et les administrations. Nos recommandations tiennent compte des réalités du terrain, des exigences réglementaires et des enjeux environnementaux.",
+    "about1": "GDG est un cabinet guinéen de conseil en géologie, mines, environnement et responsabilité sociale. Nous étudions le sous-sol, analysons les ressources et évaluons les risques pour éclairer les décisions liées aux projets miniers",
+    "about2": "Nous accompagnons les promoteurs, les sociétés minières, les investisseurs, les collectivités et les administrations. Nos recommandations tiennent compte des réalités du terrain, des exigences réglementaires et des enjeux environnementaux",
     "aboutImageAlt": "Équipe en observation sur un affleurement",
     "domainsTitle": "Nos domaines d’intervention",
+    "eyebrow":"Géo Dévéloppement Guinée",
     "domains": [
       {
         "title": "Géologie",
-        "text": "Cartographier les formations et interpréter les observations de terrain."
+        "text": "Cartographier les formations et interpréter les observations de terrain"
       },
       {
         "title": "Analyse des ressources",
-        "text": "Évaluer le potentiel minéral et préciser les incertitudes."
+        "text": "Évaluer le potentiel minéral et préciser les incertitudes"
       },
       {
         "title": "Évaluation des risques",
-        "text": "Repérer les risques et définir les mesures à prioriser."
+        "text": "Repérer les risques et définir les mesures à prioriser"
       },
       {
         "title": "Appui technique",
-        "text": "Préparer les travaux et accompagner leur suivi sur le terrain."
+        "text": "Préparer les travaux et accompagner leur suivi sur le terrain"
       }
     ],
     "environmentTitle": "Réglementation et environnement",
@@ -222,66 +223,66 @@
     "environment": [
       {
         "title": "État initial",
-        "text": "Établir un point de référence avant les travaux."
+        "text": "Établir un point de référence avant les travaux"
       },
       {
         "title": "Eau et sols",
-        "text": "Identifier les milieux sensibles à préserver."
+        "text": "Identifier les milieux sensibles à préserver"
       },
       {
         "title": "Cadre réglementaire",
-        "text": "Repérer les exigences applicables au projet."
+        "text": "Repérer les exigences applicables au projet"
       },
       {
         "title": "Suivi environnemental",
-        "text": "Suivre les impacts et les mesures de maîtrise."
+        "text": "Suivre les impacts et les mesures de maîtrise"
       }
     ],
     "missionTitle": "Notre mission, notre vision et nos valeurs",
-    "missionSubtitle": "Les principes qui guident le conseil de GDG.",
+    "missionSubtitle": "Les principes qui guident le conseil de GDG",
     "mission": [
       {
         "title": "Mission",
-        "text": "Éclairer les décisions minières par des analyses géologiques rigoureuses et un conseil adapté."
+        "text": "Éclairer les décisions minières par des analyses géologiques rigoureuses et un conseil adapté"
       },
       {
         "title": "Vision",
-        "text": "Faire de la connaissance du sous-sol un levier de décision responsable pour le secteur minier guinéen."
+        "text": "Faire de la connaissance du sous-sol un levier de décision responsable pour le secteur minier guinéen"
       },
       {
         "title": "Valeurs",
-        "text": "Agir avec rigueur, intégrité et responsabilité envers les personnes et l’environnement."
+        "text": "Agir avec rigueur, intégrité et responsabilité envers les personnes et l’environnement"
       }
     ],
     "orgEyebrow": "Organisation et gouvernance",
     "orgTitle": "Notre organisation",
-    "orgSubtitle": "Une direction générale et dix collaborateurs.",
+    "orgSubtitle": "Une direction générale et dix collaborateurs",
     "direction": "Direction",
     "director": "Directeur général",
     "directionUnit": "Direction générale",
     "member": "Collaborateur",
     "whyTitle": "Pourquoi <em>faire confiance</em> à GDG ?",
-    "whySubtitle": "Du terrain à la décision, un accompagnement qui associe expertise minière, rigueur d’analyse et attention aux impacts des projets.",
+    "whySubtitle": "Du terrain à la décision, un accompagnement qui associe expertise minière, rigueur d’analyse et attention aux impacts des projets",
     "contactCta": "Nous contacter",
     "why": [
       {
         "title": "Expertise intégrée",
-        "text": "GDG croise les analyses géologiques, techniques et environnementales pour éclairer les décisions.",
+        "text": "GDG croise les analyses géologiques, techniques et environnementales pour éclairer les décisions",
         "tag": "Approche croisée"
       },
       {
         "title": "Rigueur d’analyse",
-        "text": "Nos analyses explicitent les hypothèses, les sources et les limites des données.",
+        "text": "Nos analyses explicitent les hypothèses, les sources et les limites des données",
         "tag": "Données et méthode"
       },
       {
         "title": "Maîtrise des risques",
-        "text": "Nous repérons les points de vigilance et aidons à prioriser les mesures à prendre.",
+        "text": "Nous repérons les points de vigilance et aidons à prioriser les mesures à prendre",
         "tag": "Anticipation"
       },
       {
         "title": "Accompagnement responsable",
-        "text": "Nous adaptons notre appui à chaque projet et tenons compte des impacts sur les milieux et les communautés.",
+        "text": "Nous adaptons notre appui à chaque projet et tenons compte des impacts sur les milieux et les communautés",
         "tag": "Appui au projet"
       }
     ],
@@ -289,35 +290,35 @@
     "priorities": [
       {
         "title": "Connaissance du site",
-        "text": "Partir des observations de terrain pour comprendre les caractéristiques du site.",
+        "text": "Partir des observations de terrain pour comprendre les caractéristiques du site",
         "tag": "Géologie"
       },
       {
         "title": "Lecture des risques",
-        "text": "Identifier ce qui peut influer sur la faisabilité et le déroulement du projet.",
+        "text": "Identifier ce qui peut influer sur la faisabilité et le déroulement du projet",
         "tag": "Risques"
       },
       {
         "title": "Attention aux impacts",
-        "text": "Prendre en compte les milieux naturels et les communautés.",
+        "text": "Prendre en compte les milieux naturels et les communautés",
         "tag": "Responsabilité"
       }
     ],
     "teamEyebrow": "Notre équipe",
     "teamTitle": "Des personnes engagées sur le terrain",
-    "teamText": "Derrière chaque projet, une équipe qui met ses compétences en commun pour répondre à vos besoins.",
+    "teamText": "Derrière chaque projet, une équipe qui met ses compétences en commun pour répondre à vos besoins",
     "teamCta": "Découvrir l’équipe",
     "teamImageAlt": "L’équipe GDG sur le terrain"
   },
   "Expertise": {
     "title": "Des services miniers durables, du gisement à la réhabilitation",
-    "subtitle": "Expertise géologique, ingénierie et engagement environnemental pour une industrie minière responsable en Afrique de l’Ouest.",
+    "subtitle": "Expertise géologique, ingénierie et engagement environnemental pour une industrie minière responsable en Afrique de l’Ouest",
     "eyebrow": "Nos services miniers",
     "discoverCta": "Découvrir nos expertises",
     "contactCta": "Nous contacter",
     "domainsEyebrow": "Nos expertises minières",
     "domainsTitle": "Solutions minières durables et performantes",
-    "domainsSubtitle": "Ingénierie géologique et gestion environnementale pour une industrie responsable.",
+    "domainsSubtitle": "Ingénierie géologique et gestion environnementale pour une industrie responsable",
     "tasksTitle": "Interventions types",
     "serviceCta": "Discuter de ce service",
     "domains": [
@@ -325,7 +326,7 @@
         "title": "Exploration et géologie",
         "summary": "Cartographie, forage et modélisation 3D",
         "headline": "Modélisation précise des gisements",
-        "text": "Nous combinons méthodes géophysiques et expertise de terrain pour localiser, modéliser et évaluer les gisements.",
+        "text": "Nous combinons méthodes géophysiques et expertise de terrain pour localiser, modéliser et évaluer les gisements",
         "tasks": [
           "Levés géophysiques héliportés",
           "Étude de faisabilité du gisement",
@@ -338,7 +339,7 @@
         "title": "Extraction et ingénierie",
         "summary": "Planification, exploitation et optimisation",
         "headline": "Une exploitation planifiée et maîtrisée",
-        "text": "Nous aidons à concevoir et à organiser l’exploitation à partir de données fiables.",
+        "text": "Nous aidons à concevoir et à organiser l’exploitation à partir de données fiables",
         "tasks": [
           "Plans de mine",
           "Planification de la production",
@@ -351,7 +352,7 @@
         "title": "Traitement des minerais",
         "summary": "Procédés de valorisation et technologies",
         "headline": "Valoriser le minerai",
-        "text": "Nous étudions les procédés adaptés aux caractéristiques du minerai.",
+        "text": "Nous étudions les procédés adaptés aux caractéristiques du minerai",
         "tasks": [
           "Échantillonnage",
           "Suivi QA/QC",
@@ -364,7 +365,7 @@
         "title": "Réhabilitation et environnement",
         "summary": "Restauration des sites et biodiversité",
         "headline": "Préparer l’après-mine",
-        "text": "Nous intégrons la gestion des impacts et la remise en état dès la conception.",
+        "text": "Nous intégrons la gestion des impacts et la remise en état dès la conception",
         "tasks": [
           "État initial",
           "Gestion de l’eau et des sols",
@@ -375,40 +376,40 @@
       }
     ],
     "cycleTitle": "Un cycle d’accompagnement en six étapes",
-    "cycleSubtitle": "De la première intuition géologique à la fermeture responsable du site.",
+    "cycleSubtitle": "De la première intuition géologique à la fermeture responsable du site",
     "stepLabel": "Étape",
     "deliverableLabel": "Livrable attendu",
     "progressLabel": "Progression du cycle",
     "steps": [
       {
         "title": "Cadrage et faisabilité",
-        "text": "Analyse du potentiel préliminaire, des contraintes logistiques et des objectifs.",
-        "deliverable": "Rapport de cadrage et étude de préfaisabilité (PFS)."
+        "text": "Analyse du potentiel préliminaire, des contraintes logistiques et des objectifs",
+        "deliverable": "Rapport de cadrage et étude de préfaisabilité (PFS)"
       },
       {
         "title": "Exploration et géologie",
-        "text": "Travaux de terrain, échantillonnage et forages pour connaître le gisement.",
-        "deliverable": "Modèle géologique et estimation des ressources."
+        "text": "Travaux de terrain, échantillonnage et forages pour connaître le gisement",
+        "deliverable": "Modèle géologique et estimation des ressources"
       },
       {
         "title": "Ingénierie et conception",
-        "text": "Choix techniques et dimensionnement du projet.",
-        "deliverable": "Dossier d’ingénierie et plan de mine."
+        "text": "Choix techniques et dimensionnement du projet",
+        "deliverable": "Dossier d’ingénierie et plan de mine"
       },
       {
         "title": "Autorisations et financement",
-        "text": "Préparation des dossiers réglementaires et financiers.",
-        "deliverable": "Dossiers de permis et de financement."
+        "text": "Préparation des dossiers réglementaires et financiers",
+        "deliverable": "Dossiers de permis et de financement"
       },
       {
         "title": "Construction et exploitation",
-        "text": "Suivi des travaux, de la production et de la qualité.",
-        "deliverable": "Tableaux de suivi et rapports QA/QC."
+        "text": "Suivi des travaux, de la production et de la qualité",
+        "deliverable": "Tableaux de suivi et rapports QA/QC"
       },
       {
         "title": "Fermeture et réhabilitation",
-        "text": "Remise en état du site et suivi après exploitation.",
-        "deliverable": "Plan de fermeture et de réhabilitation."
+        "text": "Remise en état du site et suivi après exploitation",
+        "deliverable": "Plan de fermeture et de réhabilitation"
       }
     ],
     "solutionsEyebrow": "Ce que nous apportons",
@@ -416,45 +417,45 @@
     "solutions": [
       {
         "title": "Études géologiques",
-        "text": "Mieux connaître le gisement pour réduire les risques d’investissement.",
+        "text": "Mieux connaître le gisement pour réduire les risques d’investissement",
         "audience": ["Exploitant", "Investisseur"]
       },
       {
         "title": "Ingénierie et planification",
-        "text": "Concevoir des plans de mine qui améliorent la récupération.",
+        "text": "Concevoir des plans de mine qui améliorent la récupération",
         "audience": ["Exploitant"]
       },
       {
         "title": "Permis et conformité ESG",
-        "text": "Accompagnement administratif et respect des standards de durabilité.",
+        "text": "Accompagnement administratif et respect des standards de durabilité",
         "audience": ["Investisseur", "État"]
       },
       {
         "title": "Environnement",
-        "text": "Eau, biodiversité et réhabilitation intégrées dès le premier jour.",
+        "text": "Eau, biodiversité et réhabilitation intégrées dès le premier jour",
         "audience": ["Communautés", "État"]
       },
       {
         "title": "Montage financier",
-        "text": "Appui technique aux levées de fonds et aux audits préalables.",
+        "text": "Appui technique aux levées de fonds et aux audits préalables",
         "audience": ["Investisseur"]
       },
       {
         "title": "Formation et transfert",
-        "text": "Montée en compétences des équipes locales.",
+        "text": "Montée en compétences des équipes locales",
         "audience": ["État", "Exploitant"]
       }
     ],
     "projectsEyebrow": "Réalisations",
     "projectsTitle": "Des projets miniers suivis sur le terrain",
-    "projectsText": "De la bauxite à l’or, GDG accompagne les acteurs du secteur minier guinéen avec des solutions opérationnelles et durables.",
+    "projectsText": "De la bauxite à l’or, GDG accompagne les acteurs du secteur minier guinéen avec des solutions opérationnelles et durables",
     "projectsCta": "Découvrir nos projets",
     "projectsImageAlt": "Plateau bauxitique à Boké"
   },
   "References": {
     "title": "Nos références",
     "eyebrow": "Nos projets de références",
-    "subtitle": "Des projets menés sur le terrain, en géologie, mines et environnement.",
+    "subtitle": "Des projets menés sur le terrain, en géologie, mines et environnement",
     "categories": {
       "all": "Tous",
       "geology": "Géologie",
@@ -463,10 +464,10 @@
       "risks": "Risques"
     },
     "categoryTexts": {
-      "geology": "Cartographie et observations de terrain.",
-      "resources": "Potentiel minéral et incertitudes.",
-      "environment": "Eau, sols, communautés et suivi des impacts.",
-      "risks": "Repérage et mesures à prioriser."
+      "geology": "Cartographie et observations de terrain",
+      "resources": "Potentiel minéral et incertitudes",
+      "environment": "Eau, sols, communautés et suivi des impacts",
+      "risks": "Repérage et mesures à prioriser"
     },
     "fields": {
       "period": "Période",
@@ -485,14 +486,14 @@
         "id": "gaoul",
         "category": "geology",
         "title": "Cartographie géologique à 1/50 000",
-        "text": "Cartographie géologique de la zone de Gaoual–Koundara.",
+        "text": "Cartographie géologique de la zone de Gaoual–Koundara",
         "place": "Gaoual–Koundara, Guinée"
       },
       {
         "id": "sd-mining",
         "category": "resources",
         "title": "Étude de faisabilité SD Mining",
-        "text": "Visite du permis dans le cadre de l’étude de faisabilité et présentation de l’étude.",
+        "text": "Visite du permis dans le cadre de l’étude de faisabilité et présentation de l’étude",
         "place": "Boké / Boffa, Guinée",
         "period": "2026",
         "client": "SD Mining"
@@ -501,7 +502,7 @@
         "id": "bauxite",
         "category": "resources",
         "title": "Reconnaissance bauxite",
-        "text": "Projet de reconnaissance de la bauxite.",
+        "text": "Projet de reconnaissance de la bauxite",
         "place": "Gaoual, Guinée",
         "period": "Août 2026"
       },
@@ -509,14 +510,14 @@
         "id": "consultation",
         "category": "environment",
         "title": "Consultation communautaire",
-        "text": "Consultation pour la réalisation du plan de développement communautaire (PCL).",
+        "text": "Consultation pour la réalisation du plan de développement communautaire (PCL)",
         "place": "Guinée"
       },
       {
         "id": "littoral",
         "category": "geology",
         "title": "Recherche sur le sable noir",
-        "text": "Projet de recherche sur le littoral guinéen.",
+        "text": "Projet de recherche sur le littoral guinéen",
         "place": "Littoral guinéen",
         "period": "2022"
       },
@@ -524,7 +525,7 @@
         "id": "grm",
         "category": "risks",
         "title": "Validation d’une étude de faisabilité",
-        "text": "Validation de l’étude de faisabilité de la société GRM par le cabinet GDG.",
+        "text": "Validation de l’étude de faisabilité de la société GRM par le cabinet GDG",
         "place": "Guinée",
         "client": "GRM"
       }
@@ -546,73 +547,122 @@
       "Accompagner la décision"
     ],
     "ctaTitle": "Vous préparez un projet ?",
-    "ctaText": "Parlons de votre site et de vos besoins.",
+    "ctaText": "Parlons de votre site et de vos besoins",
     "ctaButton": "Nous contacter"
   },
   "Team": {
     "title": "Notre équipe",
-    "subtitle": "Une synergie d’expertises complémentaires mobilisée pour le succès de vos projets miniers et environnementaux en Guinée.",
+    "subtitle": "Une synergie d’expertises complémentaires mobilisée pour le succès de vos projets miniers et environnementaux en Guinée",
     "eyebrow": "Excellence et engagement",
     "membersTitle": "Nos collaborateurs",
-    "membersSubtitle": "Une équipe multidisciplinaire soudée par une passion commune pour le développement des ressources géologiques.",
+    "membersSubtitle": "Une équipe multidisciplinaire soudée par une passion commune pour le développement des ressources géologiques",
     "portraitPending": "Portrait à fournir",
     "directorRole": "Directeur général",
-    "directorName": "Nom à confirmer",
-    "directorBio": "Présentation à rédiger et à valider par la direction de GDG.",
+    "directorName": "Abdoulaye ARIBOT",
+    "directorBio": "Pilote l’entreprise, coordonne les équipes et veille à la qualité de chaque projet",
     "photoPending": "Photo à fournir",
     "namePending": "Prénom Nom",
     "bioPending": "Présentation à rédiger",
     "groups": [
       {
         "name": "Administration",
-        "roles": ["Assistante administrative"]
+        "members": [
+          {
+            "name": "Saran SOUMAORO",
+            "role": "Assistante administrative",
+            "bio": "Assure le suivi administratif et facilite l’organisation au quotidien"
+          }
+        ]
       },
       {
         "name": "Consultants",
-        "roles": ["Consultant senior", "Consultant environnement", "Consultant stratégie"]
+        "members": [
+          {
+            "name": "Ousmane KABA",
+            "role": "Consultant",
+            "bio": "Accompagne les clients avec des conseils adaptés à leurs besoins"
+          },
+          {
+            "name": "Boubacar Aly KEITA",
+            "role": "Consultant",
+            "bio": "Apporte son expertise à l’étude et au suivi des projets"
+          },
+          {
+            "name": "Ousmane Gaoul DIALLO",
+            "role": "Consultant",
+            "bio": "Aide à trouver des solutions concrètes, proches du terrain"
+          }
+        ]
       },
       {
         "name": "Opérations de forage",
-        "roles": ["Foreur principal", "Aide foreur"]
+        "members": [
+          {
+            "name": "Abdoulaye CAMARA",
+            "role": "Foreur principal",
+            "bio": "Conduit les opérations de forage avec rigueur et sécurité"
+          },
+          {
+            "name": "Moustapha CAMARA",
+            "role": "Aide foreur",
+            "bio": "Appuie la préparation et le déroulement des forages"
+          }
+        ]
       },
       {
         "name": "Laboratoire et géologie",
-        "roles": [
-          "Chimiste d’analyse",
-          "Géologue de mine",
-          "Géologue exploration",
-          "Géologue cartographie"
+        "members": [
+          {
+            "name": "Mamadou DIALLO",
+            "role": "Chimiste d’analyse",
+            "bio": "Analyse les échantillons pour fournir des résultats fiables"
+          },
+          {
+            "name": "Boubacar DIALLO",
+            "role": "Géologue de mine",
+            "bio": "Suit la géologie du site pour éclairer l’exploitation"
+          },
+          {
+            "name": "Pépé GUILLAVOGUI",
+            "role": "Géologue exploration",
+            "bio": "Étudie le terrain à la recherche de nouvelles ressources"
+          },
+          {
+            "name": "Amadou KEITA",
+            "role": "Géologue cartographie",
+            "bio": "Traduit les observations de terrain en cartes claires"
+          }
         ]
       }
     ],
     "spiritTitle": "Un esprit d’équipe au service de l’expertise collective",
-    "spiritText": "Chez GDG, la complémentarité de nos métiers est notre plus grande force. Géologie, forage, chimie et conseil travaillent main dans la main pour offrir des solutions intégrées.",
+    "spiritText": "Chez GDG, la complémentarité de nos métiers est notre plus grande force. Géologie, forage, chimie et conseil travaillent main dans la main pour offrir des solutions intégrées",
     "contactCta": "Nous contacter",
     "values": [
       {
         "title": "Pluridisciplinarité",
-        "text": "Intégration de tous les aspects du projet minier."
+        "text": "Intégration de tous les aspects du projet minier"
       },
       {
         "title": "Collaboration",
-        "text": "Échange constant entre terrain et laboratoire."
+        "text": "Échange constant entre terrain et laboratoire"
       },
       {
         "title": "Rigueur",
-        "text": "Une expertise scientifique vérifiée."
+        "text": "Une expertise scientifique vérifiée"
       },
       {
         "title": "Responsabilité",
-        "text": "Engagement éthique et environnemental."
+        "text": "Engagement éthique et environnemental"
       }
     ],
     "ctaTitle": "Parlons de votre projet"
   },
   "Contact": {
     "title": "Contactez-nous",
-    "subtitle": "Parlez-nous de votre projet ou adressez-nous vos questions sur nos services.",
+    "subtitle": "Parlez-nous de votre projet ou adressez-nous vos questions sur nos services",
     "formTitle": "Envoyez-nous un message",
-    "required": "Les champs marqués d’un astérisque (*) sont obligatoires.",
+    "required": "Les champs marqués d’un astérisque (*) sont obligatoires",
     "detailsTitle": "Nos coordonnées",
     "address": "Adresse",
     "phone": "Téléphone",
@@ -641,10 +691,10 @@
         "Systèmes, qualité et formation"
       ],
       "message": "Message",
-      "messagePlaceholder": "Décrivez brièvement votre projet ou votre demande.",
-      "consent": "En envoyant ce message, vous acceptez que GDG utilise vos coordonnées pour répondre à votre demande.",
+      "messagePlaceholder": "Décrivez brièvement votre projet ou votre demande",
+      "consent": "En envoyant ce message, vous acceptez que GDG utilise vos coordonnées pour répondre à votre demande",
       "submit": "Envoyer le message",
-      "unavailable": "L’envoi en ligne n’est pas encore disponible : votre message n’a pas été transmis. Contactez-nous par téléphone au (+224) 622 131 751."
+      "unavailable": "L’envoi en ligne n’est pas encore disponible : votre message n’a pas été transmis. Contactez-nous par téléphone au (+224) 622 131 751"
     }
   }
 }
